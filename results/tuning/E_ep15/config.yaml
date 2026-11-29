@@ -1,0 +1,12 @@
+name: E_ep15
+model: baseline
+optimizer: adam
+lr: 0.001
+weight_decay: 0.0
+momentum: 0.9
+batch_size: 32
+epochs: 15
+early_stopping_patience: 7
+augmentation: none
+seed: 42
+img_size: 128

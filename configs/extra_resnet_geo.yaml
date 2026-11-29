@@ -1,0 +1,4 @@
+# Extra experiment (outside the proposal): final settings + geometric augmentation.
+# Everything else is inherited from final_resnet.yaml.
+base: final_resnet
+augmentation: geo

@@ -1,0 +1,50 @@
+{
+  "test": {
+    "n": 633,
+    "accuracy": 0.6240126382306477,
+    "macro_f1": 0.605931265946193,
+    "not_fresh_recall": 0.7098445595854922,
+    "precision_highly_fresh": 0.7054263565891473,
+    "recall_highly_fresh": 0.7338709677419355,
+    "f1_highly_fresh": 0.7193675889328063,
+    "support_highly_fresh": 248,
+    "precision_fresh": 0.6229508196721312,
+    "recall_fresh": 0.3958333333333333,
+    "f1_fresh": 0.4840764331210191,
+    "support_fresh": 192,
+    "precision_not_fresh": 0.541501976284585,
+    "recall_not_fresh": 0.7098445595854922,
+    "f1_not_fresh": 0.6143497757847534,
+    "support_not_fresh": 193,
+    "errors_adjacent": 162,
+    "errors_extreme": 76,
+    "not_fresh_predicted_as_fresh_or_better": 56,
+    "confusion_matrix": [
+      [
+        182,
+        18,
+        48
+      ],
+      [
+        48,
+        76,
+        68
+      ],
+      [
+        28,
+        28,
+        137
+      ]
+    ],
+    "mean_confidence_correct": 0.7605937719345093,
+    "mean_confidence_wrong": 0.6287994384765625
+  },
+  "cost": {
+    "params": 2795811,
+    "model_size_mb": 11.242558,
+    "cpu_ms_per_image": 13.610603999113664,
+    "cpu_threads": 8,
+    "gpu_ms_per_image": 5.675165500142612,
+    "gpu_peak_inference_memory_mb": 34.83904
+  }
+}

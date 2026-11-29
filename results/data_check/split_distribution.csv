@@ -1,0 +1,25 @@
+species,freshness,train,val,test
+Chanos chanos,fresh,114,24,24
+Chanos chanos,highly_fresh,118,25,25
+Chanos chanos,not_fresh,119,26,25
+Eleutheronema tetradactylum,fresh,56,12,12
+Eleutheronema tetradactylum,highly_fresh,56,12,12
+Eleutheronema tetradactylum,not_fresh,56,12,12
+Johnius trachycephalus,fresh,56,12,12
+Johnius trachycephalus,highly_fresh,56,12,12
+Johnius trachycephalus,not_fresh,56,12,12
+Nibea albiflora,fresh,88,20,17
+Nibea albiflora,highly_fresh,122,28,23
+Nibea albiflora,not_fresh,85,18,18
+Oreochromis mossambicus,fresh,123,26,25
+Oreochromis mossambicus,highly_fresh,204,46,39
+Oreochromis mossambicus,not_fresh,114,24,24
+Oreochromis niloticus,fresh,164,34,33
+Oreochromis niloticus,highly_fresh,232,47,49
+Oreochromis niloticus,not_fresh,173,37,36
+Rastrelliger faughni,fresh,152,32,32
+Rastrelliger faughni,highly_fresh,241,53,42
+Rastrelliger faughni,not_fresh,152,33,32
+Upeneus moluccensis,fresh,177,38,37
+Upeneus moluccensis,highly_fresh,219,45,46
+Upeneus moluccensis,not_fresh,161,35,34

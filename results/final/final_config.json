@@ -1,0 +1,24 @@
+{
+  "per_group_choice": {
+    "A": "learning rate = 1e-4 (val macro F1 0.6623)",
+    "B": "batch size = 64 (val macro F1 0.6592)",
+    "C": "optimizer = AdamW (wd 1e-4) (val macro F1 0.6709)",
+    "D": "SGD momentum = 0.0 (val macro F1 0.6346)",
+    "E": "max epochs (+early stopping) = 50 (val macro F1 0.6693)",
+    "F": "augmentation = none (val macro F1 0.6426)"
+  },
+  "final_config": {
+    "name": "default",
+    "model": "baseline",
+    "optimizer": "adamw",
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "momentum": 0.9,
+    "batch_size": 64,
+    "epochs": 50,
+    "early_stopping_patience": 7,
+    "augmentation": "none",
+    "seed": 42,
+    "img_size": 128
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "files_in_dataset": 4390,
+  "broken_removed": 0,
+  "conflicting_label_duplicates_removed": 0,
+  "same_label_duplicate_copies_removed": 0,
+  "images_used": 4390,
+  "unique_photos": 3226,
+  "photos_with_multiple_crops": 491,
+  "images_from_multi_crop_photos": 1655,
+  "max_crops_per_photo": 13,
+  "split_method": "stratified by 24 classes, whole photos assigned to one split",
+  "photos_shared_between_train_and_val_or_test": 0,
+  "image_level_split_would_share_photos": 301,
+  "train": 3094,
+  "val": 663,
+  "test": 633,
+  "train_fraction": 0.7048,
+  "val_fraction": 0.151,
+  "test_fraction": 0.1442,
+  "capture_dates_per_class": {
+    "Chanos chanos | fresh": [
+      "20191002",
+      "20191003",
+      "20191112",
+      "20191113"
+    ],
+    "Chanos chanos | highly_fresh": [
+      "20190930",
+      "20191001",
+      "20191110",
+      "20191111"
+    ],
+    "Chanos chanos | not_fresh": [
+      "20191004",
+      "20191005",
+      "20191114",
+      "20191115"
+    ],
+    "Eleutheronema tetradactylum | fresh": [
+      "20191016",
+      "20191017"
+    ],
+    "Eleutheronema tetradactylum | highly_fresh": [
+      "20191014",
+      "20191015"
+    ],
+    "Eleutheronema tetradactylum | not_fresh": [
+      "20191018",
+      "20191019"
+    ],
+    "Johnius trachycephalus | fresh": [
+      "20191016",
+      "20191017"
+    ],
+    "Johnius trachycephalus | highly_fresh": [
+      "20191014",
+      "20191015"
+    ],
+    "Johnius trachycephalus | not_fresh": [
+      "20191018",
+      "20191019"
+    ],
+    "Nibea albiflora | fresh": [
+      "20191112",
+      "20191113"
+    ],
+    "Nibea albiflora | highly_fresh": [
+      "20191110",
+      "20191111"
+    ],
+    "Nibea albiflora | not_fresh": [
+      "20191114",
+      "20191115"
+    ],
+    "Oreochromis mossambicus | fresh": [
+      "20191112",
+      "20191113"
+    ],
+    "Oreochromis mossambicus | highly_fresh": [
+      "20191110",
+      "20191111"
+    ],
+    "Oreochromis mossambicus | not_fresh": [
+      "20191114",
+      "20191115"
+    ],
+    "Oreochromis niloticus | fresh": [
+      "20191002",
+      "20191003",
+      "20191112",
+      "20191113"
+    ],
+    "Oreochromis niloticus | highly_fresh": [
+      "20190930",
+      "20191001",
+      "20191110",
+      "20191111"
+    ],
+    "Oreochromis niloticus | not_fresh": [
+      "20191004",
+      "20191005",
+      "20191114",
+      "20191115"
+    ],
+    "Rastrelliger faughni | fresh": [
+      "20191016",
+      "20191017",
+      "20191112",
+      "20191113"
+    ],
+    "Rastrelliger faughni | highly_fresh": [
+      "20191014",
+      "20191015",
+      "20191110",
+      "20191111"
+    ],
+    "Rastrelliger faughni | not_fresh": [
+      "20191018",
+      "20191019",
+      "20191114",
+      "20191115"
+    ],
+    "Upeneus moluccensis | fresh": [
+      "20191016",
+      "20191017",
+      "20191112",
+      "20191113"
+    ],
+    "Upeneus moluccensis | highly_fresh": [
+      "20191014",
+      "20191015",
+      "20191110",
+      "20191111"
+    ],
+    "Upeneus moluccensis | not_fresh": [
+      "20191018",
+      "20191019",
+      "20191114",
+      "20191115"
+    ]
+  },
+  "seed": 42,
+  "near_duplicate_leakage": {
+    "cross_split_pairs_hamming<=2": 16,
+    "test_images_with_train_neighbour_hamming<=2": 5,
+    "cross_split_pairs_hamming<=4": 105,
+    "test_images_with_train_neighbour_hamming<=4": 21,
+    "cross_split_pairs_hamming<=6": 414,
+    "test_images_with_train_neighbour_hamming<=6": 76
+  },
+  "train_mean": [
+    0.48323,
+    0.44756,
+    0.42946
+  ],
+  "train_std": [
+    0.19903,
+    0.19878,
+    0.19827
+  ]
+}

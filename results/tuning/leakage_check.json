@@ -1,0 +1,17 @@
+{
+  "val_macro_f1": {
+    "photo_grouped_split": 0.6425575874747065,
+    "image_level_split": 0.6157954389419128,
+    "difference": -0.026762148532793684
+  },
+  "val_accuracy": {
+    "photo_grouped_split": 0.6606334841628959,
+    "image_level_split": 0.6367781155015197,
+    "difference": -0.023855368661376164
+  },
+  "val_not_fresh_recall": {
+    "photo_grouped_split": 0.5329949238578681,
+    "image_level_split": 0.45685279187817257,
+    "difference": -0.0761421319796955
+  }
+}

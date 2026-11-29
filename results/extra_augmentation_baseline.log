@@ -1,0 +1,60 @@
+Training baseline + geometric augmentation ...
+  [extra_baseline_geo] ep 01  train loss 1.048 acc 0.443 | val loss 1.015 acc 0.517 F1 0.437 NF-rec 0.157 | grad 2.31  (21.2s)
+  [extra_baseline_geo] ep 02  train loss 0.978 acc 0.538 | val loss 0.977 acc 0.526 F1 0.473 NF-rec 0.299 | grad 2.40  (14.6s)
+  [extra_baseline_geo] ep 03  train loss 0.941 acc 0.566 | val loss 0.964 acc 0.552 F1 0.503 NF-rec 0.244 | grad 2.53  (14.6s)
+  [extra_baseline_geo] ep 04  train loss 0.920 acc 0.573 | val loss 0.948 acc 0.563 F1 0.508 NF-rec 0.193 | grad 2.60  (9.9s)
+  [extra_baseline_geo] ep 05  train loss 0.895 acc 0.590 | val loss 0.918 acc 0.561 F1 0.524 NF-rec 0.289 | grad 2.53  (9.6s)
+  [extra_baseline_geo] ep 06  train loss 0.873 acc 0.602 | val loss 0.892 acc 0.578 F1 0.542 NF-rec 0.330 | grad 2.59  (11.4s)
+  [extra_baseline_geo] ep 07  train loss 0.870 acc 0.604 | val loss 0.934 acc 0.557 F1 0.501 NF-rec 0.274 | grad 2.83  (11.9s)
+  [extra_baseline_geo] ep 08  train loss 0.853 acc 0.604 | val loss 0.881 acc 0.576 F1 0.534 NF-rec 0.289 | grad 2.77  (10.4s)
+  [extra_baseline_geo] ep 09  train loss 0.841 acc 0.617 | val loss 0.871 acc 0.579 F1 0.554 NF-rec 0.320 | grad 2.66  (10.5s)
+  [extra_baseline_geo] ep 10  train loss 0.831 acc 0.614 | val loss 0.892 acc 0.558 F1 0.515 NF-rec 0.386 | grad 2.78  (11.4s)
+  [extra_baseline_geo] ep 11  train loss 0.827 acc 0.620 | val loss 0.861 acc 0.594 F1 0.551 NF-rec 0.320 | grad 2.84  (11.6s)
+  [extra_baseline_geo] ep 12  train loss 0.813 acc 0.632 | val loss 0.852 acc 0.591 F1 0.571 NF-rec 0.381 | grad 2.82  (10.6s)
+  [extra_baseline_geo] ep 13  train loss 0.809 acc 0.639 | val loss 0.840 acc 0.584 F1 0.557 NF-rec 0.355 | grad 3.00  (10.4s)
+  [extra_baseline_geo] ep 14  train loss 0.799 acc 0.640 | val loss 0.827 acc 0.600 F1 0.572 NF-rec 0.360 | grad 3.04  (10.5s)
+  [extra_baseline_geo] ep 15  train loss 0.783 acc 0.647 | val loss 0.854 acc 0.605 F1 0.558 NF-rec 0.274 | grad 3.00  (12.2s)
+  [extra_baseline_geo] ep 16  train loss 0.787 acc 0.648 | val loss 0.830 acc 0.599 F1 0.560 NF-rec 0.320 | grad 3.13  (11.6s)
+  [extra_baseline_geo] ep 17  train loss 0.783 acc 0.648 | val loss 0.844 acc 0.606 F1 0.574 NF-rec 0.299 | grad 3.19  (11.3s)
+  [extra_baseline_geo] ep 18  train loss 0.772 acc 0.651 | val loss 0.825 acc 0.623 F1 0.595 NF-rec 0.386 | grad 3.17  (12.8s)
+  [extra_baseline_geo] ep 19  train loss 0.758 acc 0.658 | val loss 0.824 acc 0.605 F1 0.579 NF-rec 0.365 | grad 3.07  (9.7s)
+  [extra_baseline_geo] ep 20  train loss 0.773 acc 0.655 | val loss 0.828 acc 0.599 F1 0.592 NF-rec 0.497 | grad 3.46  (12.2s)
+  [extra_baseline_geo] ep 21  train loss 0.768 acc 0.654 | val loss 0.819 acc 0.617 F1 0.584 NF-rec 0.355 | grad 3.19  (11.4s)
+  [extra_baseline_geo] ep 22  train loss 0.748 acc 0.657 | val loss 0.808 acc 0.620 F1 0.589 NF-rec 0.355 | grad 3.29  (11.8s)
+  [extra_baseline_geo] ep 23  train loss 0.750 acc 0.666 | val loss 0.810 acc 0.617 F1 0.597 NF-rec 0.416 | grad 3.53  (12.0s)
+  [extra_baseline_geo] ep 24  train loss 0.758 acc 0.663 | val loss 0.823 acc 0.606 F1 0.565 NF-rec 0.320 | grad 3.56  (11.6s)
+  [extra_baseline_geo] ep 25  train loss 0.745 acc 0.665 | val loss 0.811 acc 0.621 F1 0.583 NF-rec 0.310 | grad 3.47  (12.6s)
+  [extra_baseline_geo] ep 26  train loss 0.734 acc 0.675 | val loss 0.795 acc 0.614 F1 0.591 NF-rec 0.487 | grad 3.44  (11.4s)
+  [extra_baseline_geo] ep 27  train loss 0.726 acc 0.676 | val loss 0.830 acc 0.611 F1 0.587 NF-rec 0.325 | grad 3.49  (10.6s)
+  [extra_baseline_geo] ep 28  train loss 0.741 acc 0.665 | val loss 0.798 acc 0.630 F1 0.609 NF-rec 0.482 | grad 3.75  (11.2s)
+  [extra_baseline_geo] ep 29  train loss 0.730 acc 0.673 | val loss 0.805 acc 0.626 F1 0.593 NF-rec 0.406 | grad 3.58  (11.3s)
+  [extra_baseline_geo] ep 30  train loss 0.723 acc 0.683 | val loss 0.825 acc 0.624 F1 0.591 NF-rec 0.472 | grad 3.66  (13.0s)
+  [extra_baseline_geo] ep 31  train loss 0.724 acc 0.672 | val loss 0.780 acc 0.635 F1 0.617 NF-rec 0.497 | grad 3.78  (11.0s)
+  [extra_baseline_geo] ep 32  train loss 0.705 acc 0.689 | val loss 0.825 acc 0.629 F1 0.595 NF-rec 0.426 | grad 3.55  (11.1s)
+  [extra_baseline_geo] ep 33  train loss 0.714 acc 0.680 | val loss 0.844 acc 0.624 F1 0.589 NF-rec 0.401 | grad 3.79  (11.8s)
+  [extra_baseline_geo] ep 34  train loss 0.707 acc 0.686 | val loss 0.795 acc 0.632 F1 0.608 NF-rec 0.462 | grad 3.87  (11.1s)
+  [extra_baseline_geo] ep 35  train loss 0.707 acc 0.689 | val loss 0.765 acc 0.632 F1 0.609 NF-rec 0.421 | grad 3.82  (11.8s)
+  [extra_baseline_geo] ep 36  train loss 0.688 acc 0.699 | val loss 0.773 acc 0.626 F1 0.601 NF-rec 0.477 | grad 3.75  (12.3s)
+  [extra_baseline_geo] ep 37  train loss 0.682 acc 0.695 | val loss 0.772 acc 0.638 F1 0.616 NF-rec 0.447 | grad 3.92  (11.4s)
+  [extra_baseline_geo] ep 38  train loss 0.686 acc 0.702 | val loss 0.775 acc 0.624 F1 0.604 NF-rec 0.558 | grad 3.82  (11.9s)
+  [extra_baseline_geo] early stopping after 7 epochs without improvement.
+baseline: scoring the test set once ...
+display_name                   Baseline CNN                 Small ResNet            MobileNetV3-small           
+augmentation             none (main result) geometric none (main result) geometric none (main result)  geometric
+model                              baseline  baseline             resnet    resnet          mobilenet  mobilenet
+val_macro_f1                         0.6876    0.6174             0.5796    0.6691             0.4933     0.6318
+val_accuracy                         0.7029     0.635             0.6048    0.6848             0.5083     0.6486
+val_not_fresh_recall                 0.5279    0.4975             0.6091    0.6904             0.4518     0.5178
+val_loss_at_best                     0.7031    0.7803             0.9497    0.7523             1.8408     0.8055
+best_epoch                               49        31                  4        20                  7         30
+epochs_run                               50        38                 11        27                 14         37
+train_acc_at_best                    0.8394    0.6716             0.7631    0.7317             0.7973     0.6991
+gap_train_minus_val_acc              0.1365    0.0366             0.1583     0.047             0.2891     0.0505
+min_val_loss                         0.7005    0.7646             0.8981    0.7166             1.0631     0.7989
+train_time_s                       434.2733    447.58           146.1226   366.885           105.5666   388.4048
+test_accuracy                        0.7283    0.6682              0.624    0.6967             0.5134     0.6793
+test_macro_f1                        0.7212    0.6551             0.6059    0.6803             0.5008     0.6681
+test_not_fresh_recall                0.6114    0.6373             0.7098    0.7617             0.4819     0.6632
+test_precision_not_fresh             0.8369    0.6872             0.5415    0.6074             0.4537     0.6667
+test_errors_adjacent                    142       173                162       139                224        151
+test_errors_extreme                      30        37                 76        53                 84         52

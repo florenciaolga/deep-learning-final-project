@@ -1,0 +1,6 @@
+# Hugging Face Spaces (CPU basic). PyTorch only, CPU wheels to keep the build small.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.6.0
+torchvision==0.21.0
+pillow
+gradio==6.32.0

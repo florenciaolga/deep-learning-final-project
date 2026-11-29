@@ -1,0 +1,5 @@
+# Group C - SGD, lr 1e-2, momentum 0.9 (proposal does not fix momentum; 0.9 is the usual choice)
+base: default
+optimizer: sgd
+lr: 0.01
+momentum: 0.9

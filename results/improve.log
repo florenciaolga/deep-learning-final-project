@@ -1,0 +1,103 @@
+
+=== Stage 3: resnet (starting from 'lr 3e-4', val F1 0.7065) ===
+  improve_resnet_img224: already trained, skipping
+Training improve_resnet_img224_ep100 (resnet, lr 0.0003, 100 ep, aug geo, 224 px) ...
+  [improve_resnet_img224_ep100] ep 01  train loss 0.994 acc 0.501 | val loss 1.123 acc 0.514 F1 0.477 NF-rec 0.203 | grad 3.00  (36.9s)
+  [improve_resnet_img224_ep100] ep 02  train loss 0.943 acc 0.540 | val loss 0.956 acc 0.544 F1 0.524 NF-rec 0.340 | grad 3.14  (18.7s)
+  [improve_resnet_img224_ep100] ep 03  train loss 0.898 acc 0.593 | val loss 0.888 acc 0.561 F1 0.532 NF-rec 0.320 | grad 3.31  (18.6s)
+  [improve_resnet_img224_ep100] ep 04  train loss 0.870 acc 0.593 | val loss 0.935 acc 0.551 F1 0.512 NF-rec 0.289 | grad 3.09  (18.5s)
+  [improve_resnet_img224_ep100] ep 05  train loss 0.844 acc 0.610 | val loss 0.994 acc 0.543 F1 0.476 NF-rec 0.289 | grad 3.21  (19.0s)
+  [improve_resnet_img224_ep100] ep 06  train loss 0.831 acc 0.620 | val loss 0.872 acc 0.588 F1 0.583 NF-rec 0.492 | grad 3.55  (19.6s)
+  [improve_resnet_img224_ep100] ep 07  train loss 0.820 acc 0.629 | val loss 0.813 acc 0.617 F1 0.593 NF-rec 0.416 | grad 3.82  (20.7s)
+  [improve_resnet_img224_ep100] ep 08  train loss 0.804 acc 0.634 | val loss 0.836 acc 0.608 F1 0.579 NF-rec 0.518 | grad 3.74  (30.5s)
+  [improve_resnet_img224_ep100] ep 09  train loss 0.785 acc 0.651 | val loss 0.880 acc 0.614 F1 0.577 NF-rec 0.533 | grad 3.69  (39.0s)
+  [improve_resnet_img224_ep100] ep 10  train loss 0.776 acc 0.648 | val loss 0.847 acc 0.626 F1 0.587 NF-rec 0.340 | grad 4.19  (27.4s)
+  [improve_resnet_img224_ep100] ep 11  train loss 0.765 acc 0.653 | val loss 0.839 acc 0.603 F1 0.600 NF-rec 0.553 | grad 3.58  (28.9s)
+  [improve_resnet_img224_ep100] ep 12  train loss 0.747 acc 0.665 | val loss 0.820 acc 0.637 F1 0.617 NF-rec 0.599 | grad 3.97  (29.1s)
+  [improve_resnet_img224_ep100] ep 13  train loss 0.750 acc 0.663 | val loss 0.850 acc 0.615 F1 0.584 NF-rec 0.325 | grad 3.69  (31.2s)
+  [improve_resnet_img224_ep100] ep 14  train loss 0.728 acc 0.679 | val loss 0.796 acc 0.630 F1 0.612 NF-rec 0.487 | grad 3.77  (27.9s)
+  [improve_resnet_img224_ep100] ep 15  train loss 0.725 acc 0.682 | val loss 0.872 acc 0.591 F1 0.589 NF-rec 0.538 | grad 4.20  (27.1s)
+  [improve_resnet_img224_ep100] ep 16  train loss 0.701 acc 0.678 | val loss 0.810 acc 0.637 F1 0.601 NF-rec 0.371 | grad 4.06  (26.3s)
+  [improve_resnet_img224_ep100] ep 17  train loss 0.696 acc 0.692 | val loss 0.850 acc 0.646 F1 0.613 NF-rec 0.442 | grad 4.38  (46.8s)
+  [improve_resnet_img224_ep100] ep 18  train loss 0.684 acc 0.700 | val loss 0.793 acc 0.640 F1 0.625 NF-rec 0.675 | grad 3.97  (36.1s)
+  [improve_resnet_img224_ep100] ep 19  train loss 0.652 acc 0.707 | val loss 1.013 acc 0.609 F1 0.568 NF-rec 0.467 | grad 4.43  (63.9s)
+  [improve_resnet_img224_ep100] ep 20  train loss 0.678 acc 0.703 | val loss 0.815 acc 0.612 F1 0.604 NF-rec 0.690 | grad 4.75  (41.6s)
+  [improve_resnet_img224_ep100] ep 21  train loss 0.653 acc 0.705 | val loss 0.842 acc 0.655 F1 0.642 NF-rec 0.431 | grad 4.66  (44.4s)
+  [improve_resnet_img224_ep100] ep 22  train loss 0.639 acc 0.728 | val loss 0.756 acc 0.661 F1 0.641 NF-rec 0.513 | grad 4.83  (44.4s)
+  [improve_resnet_img224_ep100] ep 23  train loss 0.624 acc 0.725 | val loss 0.852 acc 0.647 F1 0.645 NF-rec 0.563 | grad 4.90  (50.0s)
+  [improve_resnet_img224_ep100] ep 24  train loss 0.627 acc 0.729 | val loss 0.767 acc 0.680 F1 0.659 NF-rec 0.487 | grad 4.70  (42.7s)
+  [improve_resnet_img224_ep100] ep 25  train loss 0.607 acc 0.737 | val loss 0.888 acc 0.632 F1 0.632 NF-rec 0.609 | grad 4.49  (32.0s)
+  [improve_resnet_img224_ep100] ep 26  train loss 0.583 acc 0.741 | val loss 0.767 acc 0.667 F1 0.646 NF-rec 0.497 | grad 4.99  (45.0s)
+  [improve_resnet_img224_ep100] ep 27  train loss 0.583 acc 0.737 | val loss 0.750 acc 0.677 F1 0.656 NF-rec 0.690 | grad 5.08  (46.1s)
+  [improve_resnet_img224_ep100] ep 28  train loss 0.585 acc 0.753 | val loss 0.830 acc 0.661 F1 0.635 NF-rec 0.538 | grad 5.39  (43.4s)
+  [improve_resnet_img224_ep100] ep 29  train loss 0.559 acc 0.752 | val loss 0.754 acc 0.671 F1 0.666 NF-rec 0.609 | grad 5.12  (40.8s)
+  [improve_resnet_img224_ep100] ep 30  train loss 0.547 acc 0.766 | val loss 0.801 acc 0.677 F1 0.650 NF-rec 0.431 | grad 5.59  (59.9s)
+  [improve_resnet_img224_ep100] ep 31  train loss 0.557 acc 0.764 | val loss 0.771 acc 0.689 F1 0.671 NF-rec 0.594 | grad 5.38  (78.5s)
+  [improve_resnet_img224_ep100] ep 32  train loss 0.523 acc 0.778 | val loss 0.705 acc 0.694 F1 0.676 NF-rec 0.543 | grad 4.70  (48.4s)
+  [improve_resnet_img224_ep100] ep 33  train loss 0.514 acc 0.784 | val loss 0.815 acc 0.638 F1 0.614 NF-rec 0.472 | grad 5.57  (53.4s)
+  [improve_resnet_img224_ep100] ep 34  train loss 0.504 acc 0.782 | val loss 0.870 acc 0.630 F1 0.631 NF-rec 0.614 | grad 5.58  (80.2s)
+  [improve_resnet_img224_ep100] ep 35  train loss 0.508 acc 0.783 | val loss 0.686 acc 0.689 F1 0.677 NF-rec 0.604 | grad 5.10  (60.4s)
+  [improve_resnet_img224_ep100] ep 36  train loss 0.491 acc 0.798 | val loss 0.758 acc 0.688 F1 0.679 NF-rec 0.513 | grad 5.58  (48.1s)
+  [improve_resnet_img224_ep100] ep 37  train loss 0.472 acc 0.804 | val loss 0.797 acc 0.686 F1 0.670 NF-rec 0.766 | grad 5.60  (33.1s)
+  [improve_resnet_img224_ep100] ep 38  train loss 0.444 acc 0.809 | val loss 0.811 acc 0.686 F1 0.673 NF-rec 0.492 | grad 5.60  (31.9s)
+  [improve_resnet_img224_ep100] ep 39  train loss 0.447 acc 0.806 | val loss 0.781 acc 0.701 F1 0.684 NF-rec 0.563 | grad 5.61  (32.8s)
+  [improve_resnet_img224_ep100] ep 40  train loss 0.449 acc 0.808 | val loss 0.832 acc 0.676 F1 0.675 NF-rec 0.604 | grad 5.26  (41.7s)
+  [improve_resnet_img224_ep100] ep 41  train loss 0.435 acc 0.819 | val loss 0.743 acc 0.686 F1 0.671 NF-rec 0.599 | grad 5.44  (71.8s)
+  [improve_resnet_img224_ep100] ep 42  train loss 0.407 acc 0.829 | val loss 0.970 acc 0.624 F1 0.625 NF-rec 0.599 | grad 5.59  (34.7s)
+  [improve_resnet_img224_ep100] ep 43  train loss 0.427 acc 0.827 | val loss 0.791 acc 0.692 F1 0.679 NF-rec 0.503 | grad 6.13  (48.0s)
+  [improve_resnet_img224_ep100] ep 44  train loss 0.392 acc 0.836 | val loss 0.770 acc 0.691 F1 0.669 NF-rec 0.492 | grad 5.79  (46.6s)
+  [improve_resnet_img224_ep100] ep 45  train loss 0.360 acc 0.850 | val loss 0.767 acc 0.703 F1 0.692 NF-rec 0.538 | grad 5.59  (38.1s)
+  [improve_resnet_img224_ep100] ep 46  train loss 0.375 acc 0.846 | val loss 0.808 acc 0.703 F1 0.690 NF-rec 0.640 | grad 6.10  (48.5s)
+  [improve_resnet_img224_ep100] ep 47  train loss 0.370 acc 0.850 | val loss 0.802 acc 0.698 F1 0.693 NF-rec 0.690 | grad 6.02  (34.6s)
+  [improve_resnet_img224_ep100] ep 48  train loss 0.374 acc 0.850 | val loss 0.902 acc 0.689 F1 0.671 NF-rec 0.543 | grad 5.93  (30.5s)
+  [improve_resnet_img224_ep100] ep 49  train loss 0.345 acc 0.860 | val loss 0.761 acc 0.698 F1 0.688 NF-rec 0.624 | grad 5.95  (31.9s)
+  [improve_resnet_img224_ep100] ep 50  train loss 0.342 acc 0.862 | val loss 0.894 acc 0.695 F1 0.671 NF-rec 0.665 | grad 5.93  (37.8s)
+  [improve_resnet_img224_ep100] ep 51  train loss 0.324 acc 0.865 | val loss 0.843 acc 0.710 F1 0.701 NF-rec 0.655 | grad 5.74  (43.4s)
+  [improve_resnet_img224_ep100] ep 52  train loss 0.334 acc 0.867 | val loss 0.820 acc 0.688 F1 0.681 NF-rec 0.569 | grad 5.49  (39.0s)
+  [improve_resnet_img224_ep100] ep 53  train loss 0.324 acc 0.867 | val loss 0.932 acc 0.650 F1 0.647 NF-rec 0.508 | grad 5.87  (42.2s)
+  [improve_resnet_img224_ep100] ep 54  train loss 0.310 acc 0.880 | val loss 0.958 acc 0.676 F1 0.649 NF-rec 0.416 | grad 5.81  (40.5s)
+  [improve_resnet_img224_ep100] ep 55  train loss 0.268 acc 0.898 | val loss 1.057 acc 0.670 F1 0.647 NF-rec 0.386 | grad 5.31  (34.5s)
+  [improve_resnet_img224_ep100] ep 56  train loss 0.266 acc 0.894 | val loss 0.968 acc 0.668 F1 0.663 NF-rec 0.513 | grad 6.29  (38.9s)
+  [improve_resnet_img224_ep100] ep 57  train loss 0.275 acc 0.889 | val loss 0.848 acc 0.697 F1 0.684 NF-rec 0.563 | grad 5.88  (45.5s)
+  [improve_resnet_img224_ep100] ep 58  train loss 0.258 acc 0.895 | val loss 0.795 acc 0.730 F1 0.724 NF-rec 0.665 | grad 5.55  (50.4s)
+  [improve_resnet_img224_ep100] ep 59  train loss 0.286 acc 0.885 | val loss 0.952 acc 0.685 F1 0.663 NF-rec 0.487 | grad 6.13  (43.1s)
+  [improve_resnet_img224_ep100] ep 60  train loss 0.258 acc 0.900 | val loss 0.886 acc 0.691 F1 0.683 NF-rec 0.680 | grad 6.33  (41.7s)
+  [improve_resnet_img224_ep100] ep 61  train loss 0.277 acc 0.892 | val loss 0.836 acc 0.694 F1 0.689 NF-rec 0.706 | grad 5.78  (50.8s)
+  [improve_resnet_img224_ep100] ep 62  train loss 0.249 acc 0.900 | val loss 0.922 acc 0.686 F1 0.673 NF-rec 0.487 | grad 5.73  (102.8s)
+  [improve_resnet_img224_ep100] ep 63  train loss 0.211 acc 0.920 | val loss 0.826 acc 0.721 F1 0.710 NF-rec 0.756 | grad 5.13  (41.8s)
+  [improve_resnet_img224_ep100] ep 64  train loss 0.244 acc 0.904 | val loss 0.946 acc 0.689 F1 0.670 NF-rec 0.437 | grad 6.08  (57.9s)
+  [improve_resnet_img224_ep100] ep 65  train loss 0.226 acc 0.908 | val loss 0.845 acc 0.729 F1 0.713 NF-rec 0.772 | grad 5.91  (31.1s)
+  [improve_resnet_img224_ep100] early stopping after 7 epochs without improvement.
+
+Validation summary:
+    model stage               candidate  val_macro_f1  val_accuracy  val_not_fresh_recall  best_epoch  epochs_run  best_in_stage
+ baseline     1     50 ep (main result)        0.6876        0.7029                0.5279          49          50          False
+ baseline     1                  100 ep        0.7100        0.7240                0.5888          62          77           True
+ baseline     3         128 px = 100 ep        0.7100        0.7240                0.5888          62          77           True
+ baseline     3                  224 px        0.7006        0.7089                0.6294          61          76          False
+   resnet     2 lr 1e-4 (extra aug run)        0.6691        0.6848                0.6904          20          27          False
+   resnet     2                 lr 3e-4        0.7065        0.7164                0.7107          32          39           True
+   resnet     2                 lr 1e-3        0.6889        0.7059                0.7107          44          50          False
+   resnet     3        128 px = lr 3e-4        0.7065        0.7164                0.7107          32          39          False
+   resnet     3                  224 px        0.6926        0.6983                0.6904          47          50          False
+   resnet     3          224 px, 100 ep        0.7242        0.7300                0.6650          58          65           True
+mobilenet     2 lr 1e-4 (extra aug run)        0.6318        0.6486                0.5178          30          37          False
+mobilenet     2                 lr 3e-4        0.6600        0.6712                0.5228          21          28          False
+mobilenet     2                 lr 1e-3        0.6711        0.6878                0.5025          22          29           True
+mobilenet     3        128 px = lr 1e-3        0.6711        0.6878                0.5025          22          29          False
+mobilenet     3                  224 px        0.6919        0.7059                0.5787          29          36           True
+baseline: already tested once, reusing saved test results
+resnet: scoring the test set once with improve_resnet_img224_ep100 ...
+mobilenet: already tested once, reusing saved test results
+
+Test-set comparison (each model scored once):
+                                                                          img_size      lr  val_macro_f1  test_accuracy  test_macro_f1  test_not_fresh_recall
+display_name      variant                                                                                                                                    
+Baseline CNN      main result (no aug)                                         128  0.0001        0.6876         0.7283         0.7212                 0.6114
+                  improved: 100 ep (improve_baseline_ep100)                    128  0.0001        0.7100         0.7346         0.7247                 0.6736
+Small ResNet      main result (no aug)                                         128  0.0001        0.5796         0.6240         0.6059                 0.7098
+                  extra: geo aug, lr 1e-4                                      128  0.0001        0.6691         0.6967         0.6803                 0.7617
+                  improved: 224 px, 100 ep (improve_resnet_img224_ep100)       224  0.0003        0.7242         0.7393         0.7362                 0.7098
+MobileNetV3-small main result (no aug)                                         128  0.0001        0.4933         0.5134         0.5008                 0.4819
+                  extra: geo aug, lr 1e-4                                      128  0.0001        0.6318         0.6793         0.6681                 0.6632
+                  improved: 224 px (improve_mobilenet_img224)                  224  0.0010        0.6919         0.6983         0.6846                 0.6528

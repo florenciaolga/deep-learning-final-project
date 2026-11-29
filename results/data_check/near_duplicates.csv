@@ -1,0 +1,881 @@
+i,j,hamming,file_i,file_j,same_class,md5_equal
+23,63,5,Dataset/Chanos Chanos - Fresh/IMG_20191002_063314.jpg,Dataset/Chanos Chanos - Fresh/IMG_20191003_064744.jpg,True,False
+23,225,5,Dataset/Chanos Chanos - Fresh/IMG_20191002_063314.jpg,Dataset/Chanos Chanos - Highly Fresh/IMG_20191001_063118.jpg,False,False
+23,353,4,Dataset/Chanos Chanos - Fresh/IMG_20191002_063314.jpg,Dataset/Chanos Chanos - Not Fresh/IMG_20191004_063704.jpg,False,False
+35,75,4,Dataset/Chanos Chanos - Fresh/IMG_20191002_063646.jpg,Dataset/Chanos Chanos - Fresh/IMG_20191003_065101.jpg,True,False
+47,337,2,Dataset/Chanos Chanos - Fresh/IMG_20191003_064306.jpg,Dataset/Chanos Chanos - Not Fresh/IMG_20191004_063115.jpg,False,False
+47,425,6,Dataset/Chanos Chanos - Fresh/IMG_20191003_064306.jpg,Dataset/Chanos Chanos - Not Fresh/IMG_20191114_053945.jpg,False,False
+60,390,6,Dataset/Chanos Chanos - Fresh/IMG_20191003_064707.jpg,Dataset/Chanos Chanos - Not Fresh/IMG_20191005_072258.jpg,False,False
+63,225,6,Dataset/Chanos Chanos - Fresh/IMG_20191003_064744.jpg,Dataset/Chanos Chanos - Highly Fresh/IMG_20191001_063118.jpg,False,False
+63,353,3,Dataset/Chanos Chanos - Fresh/IMG_20191003_064744.jpg,Dataset/Chanos Chanos - Not Fresh/IMG_20191004_063704.jpg,False,False
+63,369,6,Dataset/Chanos Chanos - Fresh/IMG_20191003_064744.jpg,Dataset/Chanos Chanos - Not Fresh/IMG_20191004_064057.jpg,False,False
+70,285,6,Dataset/Chanos Chanos - Fresh/IMG_20191003_064945.jpg,Dataset/Chanos Chanos - Highly Fresh/IMG_20191111_052113.jpg,False,False
+71,389,6,Dataset/Chanos Chanos - Fresh/IMG_20191003_064956.jpg,Dataset/Chanos Chanos - Not Fresh/IMG_20191005_072247.jpg,False,False
+225,353,5,Dataset/Chanos Chanos - Highly Fresh/IMG_20191001_063118.jpg,Dataset/Chanos Chanos - Not Fresh/IMG_20191004_063704.jpg,False,False
+333,371,4,Dataset/Chanos Chanos - Not Fresh/IMG_20191004_063031.jpg,Dataset/Chanos Chanos - Not Fresh/IMG_20191005_071642.jpg,True,False
+353,387,4,Dataset/Chanos Chanos - Not Fresh/IMG_20191004_063704.jpg,Dataset/Chanos Chanos - Not Fresh/IMG_20191005_072205.jpg,True,False
+377,397,6,Dataset/Chanos Chanos - Not Fresh/IMG_20191005_071905.jpg,Dataset/Chanos Chanos - Not Fresh/IMG_20191005_072450.jpg,True,False
+401,409,6,Dataset/Chanos Chanos - Not Fresh/IMG_20191005_072536.jpg,Dataset/Chanos Chanos - Not Fresh/IMG_20191005_072736.jpg,True,False
+407,3434,6,Dataset/Chanos Chanos - Not Fresh/IMG_20191005_072714.jpg,Dataset/Rastrelliger Faughni - Not Fresh/IMG_20191019_060819.jpg,False,False
+441,445,6,Dataset/Chanos Chanos - Not Fresh/IMG_20191114_054300.jpg,Dataset/Chanos Chanos - Not Fresh/IMG_20191114_054403.jpg,True,False
+441,492,5,Dataset/Chanos Chanos - Not Fresh/IMG_20191114_054300.jpg,Dataset/Chanos Chanos - Not Fresh/IMG_20191115_053616.jpg,True,False
+476,498,6,Dataset/Chanos Chanos - Not Fresh/IMG_20191115_053311.jpg,Dataset/Chanos Chanos - Not Fresh/IMG_20191115_053755.jpg,True,False
+478,489,6,Dataset/Chanos Chanos - Not Fresh/IMG_20191115_053331.jpg,Dataset/Chanos Chanos - Not Fresh/IMG_20191115_053605.jpg,True,False
+486,494,4,Dataset/Chanos Chanos - Not Fresh/IMG_20191115_053534.jpg,Dataset/Chanos Chanos - Not Fresh/IMG_20191115_053703.jpg,True,False
+488,496,6,Dataset/Chanos Chanos - Not Fresh/IMG_20191115_053541.jpg,Dataset/Chanos Chanos - Not Fresh/IMG_20191115_053729.jpg,True,False
+506,614,5,Dataset/Eleutheronema Tetradactylum - Fresh/IMG_20191016_070958.jpg,Dataset/Eleutheronema Tetradactylum - Highly Fresh/IMG_20191014_072934.jpg,False,False
+506,658,3,Dataset/Eleutheronema Tetradactylum - Fresh/IMG_20191016_070958.jpg,Dataset/Eleutheronema Tetradactylum - Highly Fresh/IMG_20191015_072146.jpg,False,False
+510,518,5,Dataset/Eleutheronema Tetradactylum - Fresh/IMG_20191016_071131.jpg,Dataset/Eleutheronema Tetradactylum - Fresh/IMG_20191016_071420.jpg,True,False
+516,532,6,Dataset/Eleutheronema Tetradactylum - Fresh/IMG_20191016_071357.jpg,Dataset/Eleutheronema Tetradactylum - Fresh/IMG_20191016_071922.jpg,True,False
+521,641,4,Dataset/Eleutheronema Tetradactylum - Fresh/IMG_20191016_071507.jpg,Dataset/Eleutheronema Tetradactylum - Highly Fresh/IMG_20191015_071718.jpg,False,False
+529,617,5,Dataset/Eleutheronema Tetradactylum - Fresh/IMG_20191016_071751.jpg,Dataset/Eleutheronema Tetradactylum - Highly Fresh/IMG_20191014_073006.jpg,False,False
+534,3575,6,Dataset/Eleutheronema Tetradactylum - Fresh/IMG_20191016_071958.jpg,Dataset/Rastrelliger Faughni - Not Fresh/IMG_20191115_061241.jpg,False,False
+562,726,6,Dataset/Eleutheronema Tetradactylum - Fresh/IMG_20191017_071626.jpg,Dataset/Eleutheronema Tetradactylum - Not Fresh/IMG_20191019_064230.jpg,False,False
+574,658,6,Dataset/Eleutheronema Tetradactylum - Fresh/IMG_20191017_072039.jpg,Dataset/Eleutheronema Tetradactylum - Highly Fresh/IMG_20191015_072146.jpg,False,False
+580,700,6,Dataset/Eleutheronema Tetradactylum - Highly Fresh/IMG_20191014_072038.jpg,Dataset/Eleutheronema Tetradactylum - Not Fresh/IMG_20191019_063257.jpg,False,False
+613,653,6,Dataset/Eleutheronema Tetradactylum - Highly Fresh/IMG_20191014_072922.jpg,Dataset/Eleutheronema Tetradactylum - Highly Fresh/IMG_20191015_072040.jpg,True,False
+617,657,6,Dataset/Eleutheronema Tetradactylum - Highly Fresh/IMG_20191014_073006.jpg,Dataset/Eleutheronema Tetradactylum - Highly Fresh/IMG_20191015_072131.jpg,True,False
+620,636,5,Dataset/Eleutheronema Tetradactylum - Highly Fresh/IMG_20191015_070833.jpg,Dataset/Eleutheronema Tetradactylum - Highly Fresh/IMG_20191015_071556.jpg,True,False
+620,700,6,Dataset/Eleutheronema Tetradactylum - Highly Fresh/IMG_20191015_070833.jpg,Dataset/Eleutheronema Tetradactylum - Not Fresh/IMG_20191019_063257.jpg,False,False
+628,708,6,Dataset/Eleutheronema Tetradactylum - Highly Fresh/IMG_20191015_071326.jpg,Dataset/Eleutheronema Tetradactylum - Not Fresh/IMG_20191019_063558.jpg,False,False
+648,724,6,Dataset/Eleutheronema Tetradactylum - Highly Fresh/IMG_20191015_071919.jpg,Dataset/Eleutheronema Tetradactylum - Not Fresh/IMG_20191019_064153.jpg,False,False
+652,692,6,Dataset/Eleutheronema Tetradactylum - Highly Fresh/IMG_20191015_072033.jpg,Dataset/Eleutheronema Tetradactylum - Not Fresh/IMG_20191018_062148.jpg,False,False
+654,702,6,Dataset/Eleutheronema Tetradactylum - Highly Fresh/IMG_20191015_072052.jpg,Dataset/Eleutheronema Tetradactylum - Not Fresh/IMG_20191019_063330.jpg,False,False
+680,720,5,Dataset/Eleutheronema Tetradactylum - Not Fresh/IMG_20191018_061739.jpg,Dataset/Eleutheronema Tetradactylum - Not Fresh/IMG_20191019_064021.jpg,True,False
+680,3750,6,Dataset/Eleutheronema Tetradactylum - Not Fresh/IMG_20191018_061739.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060519_1.jpg,False,False
+713,721,5,Dataset/Eleutheronema Tetradactylum - Not Fresh/IMG_20191019_063732.jpg,Dataset/Eleutheronema Tetradactylum - Not Fresh/IMG_20191019_064029.jpg,True,False
+720,3750,5,Dataset/Eleutheronema Tetradactylum - Not Fresh/IMG_20191019_064021.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060519_1.jpg,False,False
+740,788,6,Dataset/Johnius Trachycephalus - Fresh/IMG_20191016_065303.jpg,Dataset/Johnius Trachycephalus - Fresh/IMG_20191017_065542.jpg,True,False
+742,886,5,Dataset/Johnius Trachycephalus - Fresh/IMG_20191016_065329.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_070229.jpg,False,False
+742,974,4,Dataset/Johnius Trachycephalus - Fresh/IMG_20191016_065329.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191019_063028.jpg,False,False
+750,790,4,Dataset/Johnius Trachycephalus - Fresh/IMG_20191016_065640.jpg,Dataset/Johnius Trachycephalus - Fresh/IMG_20191017_065634.jpg,True,False
+750,830,6,Dataset/Johnius Trachycephalus - Fresh/IMG_20191016_065640.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191014_071139.jpg,False,False
+750,870,4,Dataset/Johnius Trachycephalus - Fresh/IMG_20191016_065640.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065422.jpg,False,False
+750,910,3,Dataset/Johnius Trachycephalus - Fresh/IMG_20191016_065640.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191018_060325.jpg,False,False
+750,942,6,Dataset/Johnius Trachycephalus - Fresh/IMG_20191016_065640.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191019_061911.jpg,False,False
+750,1579,6,Dataset/Johnius Trachycephalus - Fresh/IMG_20191016_065640.jpg,Dataset/Oreochromis Mossambicus - Highly Fresh/IMG_20191110_055059_7.jpg,False,False
+751,791,5,Dataset/Johnius Trachycephalus - Fresh/IMG_20191016_065651.jpg,Dataset/Johnius Trachycephalus - Fresh/IMG_20191017_065658.jpg,True,False
+751,871,6,Dataset/Johnius Trachycephalus - Fresh/IMG_20191016_065651.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065432.jpg,False,False
+753,873,6,Dataset/Johnius Trachycephalus - Fresh/IMG_20191016_065717.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065501.jpg,False,False
+757,917,6,Dataset/Johnius Trachycephalus - Fresh/IMG_20191016_065903.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191018_060506.jpg,False,False
+758,774,6,Dataset/Johnius Trachycephalus - Fresh/IMG_20191016_065924.jpg,Dataset/Johnius Trachycephalus - Fresh/IMG_20191016_070554.jpg,True,False
+758,838,5,Dataset/Johnius Trachycephalus - Fresh/IMG_20191016_065924.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191014_071359.jpg,False,False
+758,918,6,Dataset/Johnius Trachycephalus - Fresh/IMG_20191016_065924.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191018_060518.jpg,False,False
+761,921,6,Dataset/Johnius Trachycephalus - Fresh/IMG_20191016_070120.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191018_060609.jpg,False,False
+761,1270,6,Dataset/Johnius Trachycephalus - Fresh/IMG_20191016_070120.jpg,Dataset/Nibea Albiflora - Fresh/IMG_20191113_061050_3.jpg,False,False
+766,886,5,Dataset/Johnius Trachycephalus - Fresh/IMG_20191016_070336.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_070229.jpg,False,False
+774,778,6,Dataset/Johnius Trachycephalus - Fresh/IMG_20191016_070554.jpg,Dataset/Johnius Trachycephalus - Fresh/IMG_20191016_070710.jpg,True,False
+774,854,6,Dataset/Johnius Trachycephalus - Fresh/IMG_20191016_070554.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191014_071846.jpg,False,False
+774,858,6,Dataset/Johnius Trachycephalus - Fresh/IMG_20191016_070554.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191014_071930.jpg,False,False
+778,858,6,Dataset/Johnius Trachycephalus - Fresh/IMG_20191016_070710.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191014_071930.jpg,False,False
+778,886,5,Dataset/Johnius Trachycephalus - Fresh/IMG_20191016_070710.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_070229.jpg,False,False
+786,914,5,Dataset/Johnius Trachycephalus - Fresh/IMG_20191017_065424.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191018_060409.jpg,False,False
+786,954,6,Dataset/Johnius Trachycephalus - Fresh/IMG_20191017_065424.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191019_062300.jpg,False,False
+790,794,5,Dataset/Johnius Trachycephalus - Fresh/IMG_20191017_065634.jpg,Dataset/Johnius Trachycephalus - Fresh/IMG_20191017_065737.jpg,True,False
+790,870,2,Dataset/Johnius Trachycephalus - Fresh/IMG_20191017_065634.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065422.jpg,False,False
+790,874,6,Dataset/Johnius Trachycephalus - Fresh/IMG_20191017_065634.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065525.jpg,False,False
+790,914,5,Dataset/Johnius Trachycephalus - Fresh/IMG_20191017_065634.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191018_060409.jpg,False,False
+790,942,4,Dataset/Johnius Trachycephalus - Fresh/IMG_20191017_065634.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191019_061911.jpg,False,False
+790,954,6,Dataset/Johnius Trachycephalus - Fresh/IMG_20191017_065634.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191019_062300.jpg,False,False
+791,871,5,Dataset/Johnius Trachycephalus - Fresh/IMG_20191017_065658.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065432.jpg,False,False
+791,911,6,Dataset/Johnius Trachycephalus - Fresh/IMG_20191017_065658.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191018_060333.jpg,False,False
+791,915,6,Dataset/Johnius Trachycephalus - Fresh/IMG_20191017_065658.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191018_060416.jpg,False,False
+791,959,6,Dataset/Johnius Trachycephalus - Fresh/IMG_20191017_065658.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191019_062458.jpg,False,False
+794,834,4,Dataset/Johnius Trachycephalus - Fresh/IMG_20191017_065737.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191014_071227.jpg,False,False
+794,862,6,Dataset/Johnius Trachycephalus - Fresh/IMG_20191017_065737.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065145.jpg,False,False
+794,866,5,Dataset/Johnius Trachycephalus - Fresh/IMG_20191017_065737.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065259.jpg,False,False
+794,870,5,Dataset/Johnius Trachycephalus - Fresh/IMG_20191017_065737.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065422.jpg,False,False
+794,874,3,Dataset/Johnius Trachycephalus - Fresh/IMG_20191017_065737.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065525.jpg,False,False
+794,914,2,Dataset/Johnius Trachycephalus - Fresh/IMG_20191017_065737.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191018_060409.jpg,False,False
+794,954,1,Dataset/Johnius Trachycephalus - Fresh/IMG_20191017_065737.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191019_062300.jpg,False,False
+798,838,4,Dataset/Johnius Trachycephalus - Fresh/IMG_20191017_065915.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191014_071359.jpg,False,False
+798,918,3,Dataset/Johnius Trachycephalus - Fresh/IMG_20191017_065915.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191018_060518.jpg,False,False
+798,922,6,Dataset/Johnius Trachycephalus - Fresh/IMG_20191017_065915.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191018_060623.jpg,False,False
+799,919,6,Dataset/Johnius Trachycephalus - Fresh/IMG_20191017_065929.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191018_060525.jpg,False,False
+830,862,5,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191014_071139.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065145.jpg,True,False
+830,870,6,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191014_071139.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065422.jpg,True,False
+830,874,6,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191014_071139.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065525.jpg,True,False
+830,886,5,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191014_071139.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_070229.jpg,True,False
+830,974,6,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191014_071139.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191019_063028.jpg,False,False
+834,866,5,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191014_071227.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065259.jpg,True,False
+834,874,5,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191014_071227.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065525.jpg,True,False
+834,914,6,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191014_071227.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191018_060409.jpg,False,False
+834,954,5,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191014_071227.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191019_062300.jpg,False,False
+834,978,6,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191014_071227.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191019_063145.jpg,False,False
+835,853,6,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191014_071235.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191014_071824.jpg,True,False
+838,918,3,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191014_071359.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191018_060518.jpg,False,False
+838,958,5,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191014_071359.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191019_062449.jpg,False,False
+843,963,4,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191014_071458.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191019_062611.jpg,False,False
+854,858,6,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191014_071846.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191014_071930.jpg,True,False
+862,866,5,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065145.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065259.jpg,True,False
+862,870,5,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065145.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065422.jpg,True,False
+862,874,5,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065145.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065525.jpg,True,False
+862,886,4,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065145.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_070229.jpg,True,False
+862,914,6,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065145.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191018_060409.jpg,False,False
+866,870,6,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065259.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065422.jpg,True,False
+866,874,4,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065259.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065525.jpg,True,False
+866,954,6,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065259.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191019_062300.jpg,False,False
+870,874,4,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065422.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065525.jpg,True,False
+870,886,5,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065422.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_070229.jpg,True,False
+870,910,5,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065422.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191018_060325.jpg,False,False
+870,914,5,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065422.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191018_060409.jpg,False,False
+870,942,6,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065422.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191019_061911.jpg,False,False
+870,954,6,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065422.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191019_062300.jpg,False,False
+874,914,3,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065525.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191018_060409.jpg,False,False
+874,954,2,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_065525.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191019_062300.jpg,False,False
+886,934,4,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_070229.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191018_061003.jpg,False,False
+886,974,5,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_070229.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191019_063028.jpg,False,False
+894,898,6,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_070554.jpg,Dataset/Johnius Trachycephalus - Highly Fresh/IMG_20191015_070736.jpg,True,False
+910,974,5,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191018_060325.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191019_063028.jpg,True,False
+911,3664,6,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191018_060333.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062750.jpg,False,False
+914,954,1,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191018_060409.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191019_062300.jpg,True,False
+918,922,5,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191018_060518.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191018_060623.jpg,True,False
+918,958,6,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191018_060518.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191019_062449.jpg,True,False
+934,974,5,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191018_061003.jpg,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191019_063028.jpg,True,False
+942,3608,6,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191019_061911.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062848.jpg,False,False
+942,3869,6,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191019_061911.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065416.jpg,False,False
+942,3874,6,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191019_061911.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065616.jpg,False,False
+942,3906,6,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191019_061911.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063042.jpg,False,False
+942,3914,4,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191019_061911.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063305.jpg,False,False
+961,3721,5,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191019_062543.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060233.jpg,False,False
+964,1083,5,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191019_062657.jpg,Dataset/Nibea Albiflora -  Highly Fresh/IMG_20191111_063212.jpg,False,False
+964,1335,6,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191019_062657.jpg,Dataset/Nibea Albiflora - Not Fresh/IMG_20191114_063043_1.jpg,False,False
+964,1385,6,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191019_062657.jpg,Dataset/Nibea Albiflora - Not Fresh/IMG_20191115_062416.jpg,False,False
+971,4113,6,Dataset/Johnius Trachycephalus - Not Fresh/IMG_20191019_062914.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061025_4.jpg,False,False
+989,2522,6,Dataset/Nibea Albiflora -  Highly Fresh/IMG_20191110_055950.jpg,Dataset/Oreochromis Niloticus - Highly Fresh/IMG_20191111_054037_1.jpg,False,False
+1068,1232,6,Dataset/Nibea Albiflora -  Highly Fresh/IMG_20191111_063031.jpg,Dataset/Nibea Albiflora - Fresh/IMG_20191113_060345.jpg,False,False
+1083,1335,5,Dataset/Nibea Albiflora -  Highly Fresh/IMG_20191111_063212.jpg,Dataset/Nibea Albiflora - Not Fresh/IMG_20191114_063043_1.jpg,False,False
+1083,2643,5,Dataset/Nibea Albiflora -  Highly Fresh/IMG_20191111_063212.jpg,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191005_071003.jpg,False,False
+1084,1381,5,Dataset/Nibea Albiflora -  Highly Fresh/IMG_20191111_063216.jpg,Dataset/Nibea Albiflora - Not Fresh/IMG_20191115_062348_2.jpg,False,False
+1088,1111,5,Dataset/Nibea Albiflora -  Highly Fresh/IMG_20191111_063253.jpg,Dataset/Nibea Albiflora -  Highly Fresh/IMG_20191111_063422_3.jpg,True,False
+1092,1220,4,Dataset/Nibea Albiflora -  Highly Fresh/IMG_20191111_063323.jpg,Dataset/Nibea Albiflora - Fresh/IMG_20191112_061819_1.jpg,False,False
+1108,1111,5,Dataset/Nibea Albiflora -  Highly Fresh/IMG_20191111_063413_4.jpg,Dataset/Nibea Albiflora -  Highly Fresh/IMG_20191111_063422_3.jpg,True,False
+1116,1374,5,Dataset/Nibea Albiflora -  Highly Fresh/IMG_20191111_063523_3.jpg,Dataset/Nibea Albiflora - Not Fresh/IMG_20191115_062220_3.jpg,False,False
+1140,1141,6,Dataset/Nibea Albiflora -  Highly Fresh/IMG_20191111_063940_4.jpg,Dataset/Nibea Albiflora -  Highly Fresh/IMG_20191111_063952_1.jpg,True,False
+1149,4019,6,Dataset/Nibea Albiflora -  Highly Fresh/IMG_20191111_064124.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074045.jpg,False,False
+1164,1166,3,Dataset/Nibea Albiflora - Fresh/IMG_20191112_061125_2.jpg,Dataset/Nibea Albiflora - Fresh/IMG_20191112_061136_2.jpg,True,False
+1193,1201,6,Dataset/Nibea Albiflora - Fresh/IMG_20191112_061521_1.jpg,Dataset/Nibea Albiflora - Fresh/IMG_20191112_061657_1.jpg,True,False
+1193,3751,6,Dataset/Nibea Albiflora - Fresh/IMG_20191112_061521_1.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060519_2.jpg,False,False
+1206,1220,6,Dataset/Nibea Albiflora - Fresh/IMG_20191112_061715_1.jpg,Dataset/Nibea Albiflora - Fresh/IMG_20191112_061819_1.jpg,True,False
+1247,3803,5,Dataset/Nibea Albiflora - Fresh/IMG_20191113_060710_1.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_061836_2.jpg,False,False
+1251,3723,6,Dataset/Nibea Albiflora - Fresh/IMG_20191113_060756_1.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060241.jpg,False,False
+1259,3862,6,Dataset/Nibea Albiflora - Fresh/IMG_20191113_060939_1.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_064950.jpg,False,False
+1259,3892,6,Dataset/Nibea Albiflora - Fresh/IMG_20191113_060939_1.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062554.jpg,False,False
+1259,4356,6,Dataset/Nibea Albiflora - Fresh/IMG_20191113_060939_1.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191115_063629.jpg,False,False
+1263,3670,6,Dataset/Nibea Albiflora - Fresh/IMG_20191113_060958.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062945.jpg,False,False
+1263,3897,5,Dataset/Nibea Albiflora - Fresh/IMG_20191113_060958.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062736.jpg,False,False
+1263,4018,6,Dataset/Nibea Albiflora - Fresh/IMG_20191113_060958.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074040.jpg,False,False
+1263,4045,4,Dataset/Nibea Albiflora - Fresh/IMG_20191113_060958.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074320_4.jpg,False,False
+1265,1267,3,Dataset/Nibea Albiflora - Fresh/IMG_20191113_061004.jpg,Dataset/Nibea Albiflora - Fresh/IMG_20191113_061004_2.jpg,True,False
+1292,1296,6,Dataset/Nibea Albiflora - Not Fresh/IMG_20191114_062526_3.jpg,Dataset/Nibea Albiflora - Not Fresh/IMG_20191114_062537_4.jpg,True,False
+1386,3862,5,Dataset/Nibea Albiflora - Not Fresh/IMG_20191115_062430.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_064950.jpg,False,False
+1405,1954,4,Dataset/Oreochromis Mossambicus - Fresh/IMG_20191112_054251.jpg,Dataset/Oreochromis Mossambicus - Not Fresh/IMG_20191115_055326.jpg,False,False
+1409,1502,6,Dataset/Oreochromis Mossambicus - Fresh/IMG_20191112_054323.jpg,Dataset/Oreochromis Mossambicus - Fresh/IMG_20191113_054516.jpg,True,False
+1417,1418,3,Dataset/Oreochromis Mossambicus - Fresh/IMG_20191112_054427_3.jpg,Dataset/Oreochromis Mossambicus - Fresh/IMG_20191112_054427_4.jpg,True,False
+1511,1762,5,Dataset/Oreochromis Mossambicus - Fresh/IMG_20191113_054634_1.jpg,Dataset/Oreochromis Mossambicus - Highly Fresh/IMG_20191111_054835.jpg,False,False
+1523,1525,3,Dataset/Oreochromis Mossambicus - Fresh/IMG_20191113_054732_1.jpg,Dataset/Oreochromis Mossambicus - Fresh/IMG_20191113_054732_3.jpg,True,False
+1603,3293,6,Dataset/Oreochromis Mossambicus - Highly Fresh/IMG_20191110_055129_3.jpg,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191110_075406_5.jpg,False,False
+1603,3750,4,Dataset/Oreochromis Mossambicus - Highly Fresh/IMG_20191110_055129_3.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060519_1.jpg,False,False
+1603,3834,3,Dataset/Oreochromis Mossambicus - Highly Fresh/IMG_20191110_055129_3.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_062245_3.jpg,False,False
+1603,4045,5,Dataset/Oreochromis Mossambicus - Highly Fresh/IMG_20191110_055129_3.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074320_4.jpg,False,False
+1632,1633,2,Dataset/Oreochromis Mossambicus - Highly Fresh/IMG_20191110_055218_4.jpg,Dataset/Oreochromis Mossambicus - Highly Fresh/IMG_20191110_055218_5.jpg,True,False
+1720,2410,5,Dataset/Oreochromis Mossambicus - Highly Fresh/IMG_20191110_080122.jpg,Dataset/Oreochromis Niloticus - Highly Fresh/IMG_20191110_072531.jpg,False,False
+1727,1728,5,Dataset/Oreochromis Mossambicus - Highly Fresh/IMG_20191110_080139_2.jpg,Dataset/Oreochromis Mossambicus - Highly Fresh/IMG_20191110_080139_@.jpg,True,False
+1842,1847,6,Dataset/Oreochromis Mossambicus - Highly Fresh/IMG_20191111_055827_1.jpg,Dataset/Oreochromis Mossambicus - Highly Fresh/IMG_20191111_055848_4.jpg,True,False
+1914,1921,5,Dataset/Oreochromis Mossambicus - Not Fresh/IMG_20191114_060701_1.jpg,Dataset/Oreochromis Mossambicus - Not Fresh/IMG_20191114_060721_1.jpg,True,False
+1915,1922,5,Dataset/Oreochromis Mossambicus - Not Fresh/IMG_20191114_060701_2.jpg,Dataset/Oreochromis Mossambicus - Not Fresh/IMG_20191114_060721_2.jpg,True,False
+1937,1944,5,Dataset/Oreochromis Mossambicus - Not Fresh/IMG_20191114_060850_3.jpg,Dataset/Oreochromis Mossambicus - Not Fresh/IMG_20191114_060903_3.jpg,True,False
+2037,2636,5,Dataset/Oreochromis Niloticus - Fresh/IMG_20191002_064202.jpg,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191005_070815.jpg,False,False
+2069,2588,5,Dataset/Oreochromis Niloticus - Fresh/IMG_20191003_063232.jpg,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191004_064236.jpg,False,False
+2094,2613,6,Dataset/Oreochromis Niloticus - Fresh/IMG_20191003_063851.jpg,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191004_064802.jpg,False,False
+2105,2672,6,Dataset/Oreochromis Niloticus - Fresh/IMG_20191112_053125.jpg,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191114_054950.jpg,False,False
+2105,2694,4,Dataset/Oreochromis Niloticus - Fresh/IMG_20191112_053125.jpg,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191114_055347.jpg,False,False
+2106,2224,6,Dataset/Oreochromis Niloticus - Fresh/IMG_20191112_053136.jpg,Dataset/Oreochromis Niloticus - Fresh/IMG_20191113_053947.jpg,True,False
+2140,2561,6,Dataset/Oreochromis Niloticus - Fresh/IMG_20191112_053704.jpg,Dataset/Oreochromis Niloticus - Highly Fresh/IMG_20191111_054505.jpg,False,False
+2146,2152,6,Dataset/Oreochromis Niloticus - Fresh/IMG_20191112_053749.jpg,Dataset/Oreochromis Niloticus - Fresh/IMG_20191112_053833_1.jpg,True,False
+2148,2711,6,Dataset/Oreochromis Niloticus - Fresh/IMG_20191112_053819.jpg,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191114_055507_2.jpg,False,False
+2152,2772,5,Dataset/Oreochromis Niloticus - Fresh/IMG_20191112_053833_1.jpg,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191115_054457_1.jpg,False,False
+2157,2171,5,Dataset/Oreochromis Niloticus - Fresh/IMG_20191112_053854_2.jpg,Dataset/Oreochromis Niloticus - Fresh/IMG_20191112_053959_1.jpg,True,False
+2187,2219,6,Dataset/Oreochromis Niloticus - Fresh/IMG_20191113_053055.jpg,Dataset/Oreochromis Niloticus - Fresh/IMG_20191113_053829.jpg,True,False
+2187,2499,5,Dataset/Oreochromis Niloticus - Fresh/IMG_20191113_053055.jpg,Dataset/Oreochromis Niloticus - Highly Fresh/IMG_20191111_053838.jpg,False,False
+2188,2666,6,Dataset/Oreochromis Niloticus - Fresh/IMG_20191113_053112.jpg,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191114_054809.jpg,False,False
+2192,2684,6,Dataset/Oreochromis Niloticus - Fresh/IMG_20191113_053223.jpg,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191114_055156.jpg,False,False
+2199,2663,5,Dataset/Oreochromis Niloticus - Fresh/IMG_20191113_053411_1.jpg,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191114_054732.jpg,False,False
+2199,2755,6,Dataset/Oreochromis Niloticus - Fresh/IMG_20191113_053411_1.jpg,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191115_054050.jpg,False,False
+2216,2229,6,Dataset/Oreochromis Niloticus - Fresh/IMG_20191113_053810.jpg,Dataset/Oreochromis Niloticus - Fresh/IMG_20191113_054029.jpg,True,False
+2216,2673,5,Dataset/Oreochromis Niloticus - Fresh/IMG_20191113_053810.jpg,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191114_055009.jpg,False,False
+2216,2694,6,Dataset/Oreochromis Niloticus - Fresh/IMG_20191113_053810.jpg,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191114_055347.jpg,False,False
+2219,2499,5,Dataset/Oreochromis Niloticus - Fresh/IMG_20191113_053829.jpg,Dataset/Oreochromis Niloticus - Highly Fresh/IMG_20191111_053838.jpg,False,False
+2219,2697,5,Dataset/Oreochromis Niloticus - Fresh/IMG_20191113_053829.jpg,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191114_055402.jpg,False,False
+2223,2495,6,Dataset/Oreochromis Niloticus - Fresh/IMG_20191113_053941.jpg,Dataset/Oreochromis Niloticus - Highly Fresh/IMG_20191111_053740.jpg,False,False
+2421,2424,6,Dataset/Oreochromis Niloticus - Highly Fresh/IMG_20191110_072703.jpg,Dataset/Oreochromis Niloticus - Highly Fresh/IMG_20191110_072711_1.jpg,True,False
+2437,2443,6,Dataset/Oreochromis Niloticus - Highly Fresh/IMG_20191110_072736_3.jpg,Dataset/Oreochromis Niloticus - Highly Fresh/IMG_20191110_072801_3.jpg,True,False
+2449,2699,5,Dataset/Oreochromis Niloticus - Highly Fresh/IMG_20191110_072959.jpg,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191114_055409.jpg,False,False
+2489,2547,4,Dataset/Oreochromis Niloticus - Highly Fresh/IMG_20191111_053609.jpg,Dataset/Oreochromis Niloticus - Highly Fresh/IMG_20191111_054245.jpg,True,False
+2490,2761,5,Dataset/Oreochromis Niloticus - Highly Fresh/IMG_20191111_053621.jpg,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191115_054217.jpg,False,False
+2502,2819,6,Dataset/Oreochromis Niloticus - Highly Fresh/IMG_20191111_053849.jpg,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191115_055117.jpg,False,False
+2538,2545,6,Dataset/Oreochromis Niloticus - Highly Fresh/IMG_20191111_054156_7.jpg,Dataset/Oreochromis Niloticus - Highly Fresh/IMG_20191111_054215_7.jpg,True,False
+2550,2739,6,Dataset/Oreochromis Niloticus - Highly Fresh/IMG_20191111_054316_2.jpg,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191114_055826_4.jpg,False,False
+2644,2660,2,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191005_071013.jpg,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191005_071452.jpg,True,False
+2672,2694,6,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191114_054950.jpg,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191114_055347.jpg,True,False
+2673,2694,5,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191114_055009.jpg,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191114_055347.jpg,True,False
+2673,2698,6,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191114_055009.jpg,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191114_055405.jpg,True,False
+2693,2698,6,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191114_055340.jpg,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191114_055405.jpg,True,False
+2697,2758,6,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191114_055402.jpg,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191115_054130.jpg,True,False
+2721,2792,5,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191114_055710.jpg,Dataset/Oreochromis Niloticus - Not Fresh/IMG_20191115_054730.jpg,True,False
+2843,3435,6,Dataset/Rastrelliger Faughni - Fresh/IMG_20191016_064338.jpg,Dataset/Rastrelliger Faughni - Not Fresh/IMG_20191019_060900.jpg,False,False
+2848,3104,6,Dataset/Rastrelliger Faughni - Fresh/IMG_20191016_064539.jpg,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191015_064312.jpg,False,False
+2849,2889,6,Dataset/Rastrelliger Faughni - Fresh/IMG_20191016_064612.jpg,Dataset/Rastrelliger Faughni - Fresh/IMG_20191017_064015.jpg,True,False
+2859,3405,5,Dataset/Rastrelliger Faughni - Fresh/IMG_20191016_064941.jpg,Dataset/Rastrelliger Faughni - Not Fresh/IMG_20191018_055659.jpg,False,False
+2859,3421,6,Dataset/Rastrelliger Faughni - Fresh/IMG_20191016_064941.jpg,Dataset/Rastrelliger Faughni - Not Fresh/IMG_20191019_060430.jpg,False,False
+2860,2892,6,Dataset/Rastrelliger Faughni - Fresh/IMG_20191016_064956.jpg,Dataset/Rastrelliger Faughni - Fresh/IMG_20191017_064114.jpg,True,False
+2873,2889,6,Dataset/Rastrelliger Faughni - Fresh/IMG_20191017_063450.jpg,Dataset/Rastrelliger Faughni - Fresh/IMG_20191017_064015.jpg,True,False
+2881,3057,5,Dataset/Rastrelliger Faughni - Fresh/IMG_20191017_063730.jpg,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191014_070047.jpg,False,False
+2885,3405,6,Dataset/Rastrelliger Faughni - Fresh/IMG_20191017_063921.jpg,Dataset/Rastrelliger Faughni - Not Fresh/IMG_20191018_055659.jpg,False,False
+2894,3108,5,Dataset/Rastrelliger Faughni - Fresh/IMG_20191017_064217.jpg,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191015_064409.jpg,False,False
+2914,3220,4,Dataset/Rastrelliger Faughni - Fresh/IMG_20191112_062435.jpg,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191110_074546.jpg,False,False
+2923,2925,2,Dataset/Rastrelliger Faughni - Fresh/IMG_20191112_062642_1.jpg,Dataset/Rastrelliger Faughni - Fresh/IMG_20191112_062702_1.jpg,True,False
+2923,2927,4,Dataset/Rastrelliger Faughni - Fresh/IMG_20191112_062642_1.jpg,Dataset/Rastrelliger Faughni - Fresh/IMG_20191112_062712_1.jpg,True,False
+2925,2927,4,Dataset/Rastrelliger Faughni - Fresh/IMG_20191112_062702_1.jpg,Dataset/Rastrelliger Faughni - Fresh/IMG_20191112_062712_1.jpg,True,False
+2926,2929,5,Dataset/Rastrelliger Faughni - Fresh/IMG_20191112_062702_2.jpg,Dataset/Rastrelliger Faughni - Fresh/IMG_20191112_062712_3.jpg,True,False
+2932,2934,6,Dataset/Rastrelliger Faughni - Fresh/IMG_20191112_062732_3.jpg,Dataset/Rastrelliger Faughni - Fresh/IMG_20191112_062741_2.jpg,True,False
+2948,2956,4,Dataset/Rastrelliger Faughni - Fresh/IMG_20191112_063511.jpg,Dataset/Rastrelliger Faughni - Fresh/IMG_20191112_063742_2.jpg,True,False
+2949,2955,4,Dataset/Rastrelliger Faughni - Fresh/IMG_20191112_063514.jpg,Dataset/Rastrelliger Faughni - Fresh/IMG_20191112_063742_1.jpg,True,False
+2953,3488,6,Dataset/Rastrelliger Faughni - Fresh/IMG_20191112_063526.jpg,Dataset/Rastrelliger Faughni - Not Fresh/IMG_20191114_061707.jpg,False,False
+2958,2963,4,Dataset/Rastrelliger Faughni - Fresh/IMG_20191112_063747_2.jpg,Dataset/Rastrelliger Faughni - Fresh/IMG_20191112_063810_1.jpg,True,False
+2981,3469,6,Dataset/Rastrelliger Faughni - Fresh/IMG_20191113_055313.jpg,Dataset/Rastrelliger Faughni - Not Fresh/IMG_20191114_061237.jpg,False,False
+3019,3545,6,Dataset/Rastrelliger Faughni - Fresh/IMG_20191113_055851.jpg,Dataset/Rastrelliger Faughni - Not Fresh/IMG_20191115_060610.jpg,False,False
+3025,3496,5,Dataset/Rastrelliger Faughni - Fresh/IMG_20191113_055929_2.jpg,Dataset/Rastrelliger Faughni - Not Fresh/IMG_20191114_061756.jpg,False,False
+3038,3267,5,Dataset/Rastrelliger Faughni - Fresh/IMG_20191113_060025_2.jpg,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191110_075147.jpg,False,False
+3040,3470,6,Dataset/Rastrelliger Faughni - Fresh/IMG_20191113_060119_1.jpg,Dataset/Rastrelliger Faughni - Not Fresh/IMG_20191114_061247.jpg,False,False
+3050,3058,6,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191014_065848.jpg,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191014_070058.jpg,True,False
+3054,3062,6,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191014_070011.jpg,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191014_070205.jpg,True,False
+3057,3433,5,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191014_070047.jpg,Dataset/Rastrelliger Faughni - Not Fresh/IMG_20191019_060811.jpg,False,False
+3062,3110,6,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191014_070205.jpg,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191015_064500.jpg,True,False
+3068,3306,5,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191014_070331.jpg,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191111_061740.jpg,True,False
+3125,3869,5,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191110_055518_1.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065416.jpg,False,False
+3125,3906,5,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191110_055518_1.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063042.jpg,False,False
+3125,3914,5,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191110_055518_1.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063305.jpg,False,False
+3228,3319,6,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191110_074819.jpg,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191111_062043.jpg,True,False
+3239,3265,6,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191110_074915.jpg,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191110_075138.jpg,True,False
+3275,3285,4,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191110_075312_1.jpg,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191110_075351_2.jpg,True,False
+3282,3293,5,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191110_075320_3.jpg,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191110_075406_5.jpg,True,False
+3282,4093,6,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191110_075320_3.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060913_2.jpg,False,False
+3282,4309,6,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191110_075320_3.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_064007_3.jpg,False,False
+3291,3298,6,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191110_075406_3.jpg,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191110_075422_4.jpg,True,False
+3293,4309,5,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191110_075406_5.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_064007_3.jpg,False,False
+3321,3342,6,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191111_062053.jpg,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191111_062252_2.jpg,True,False
+3326,3334,5,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191111_062131.jpg,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191111_062228_2.jpg,True,False
+3328,3494,6,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191111_062139.jpg,Dataset/Rastrelliger Faughni - Not Fresh/IMG_20191114_061749.jpg,False,False
+3339,3346,6,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191111_062249_1.jpg,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191111_062306_2.jpg,True,False
+3340,3348,5,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191111_062249_2.jpg,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191111_062306_4.jpg,True,False
+3364,3370,3,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191111_062555.jpg,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191111_062623_2.jpg,True,False
+3377,3564,5,Dataset/Rastrelliger Faughni - Highly Fresh/IMG_20191111_062758_3.jpg,Dataset/Rastrelliger Faughni - Not Fresh/IMG_20191115_061020.jpg,False,False
+3387,3427,6,Dataset/Rastrelliger Faughni - Not Fresh/IMG_20191018_055202.jpg,Dataset/Rastrelliger Faughni - Not Fresh/IMG_20191019_060602.jpg,True,False
+3398,3446,6,Dataset/Rastrelliger Faughni - Not Fresh/IMG_20191018_055515.jpg,Dataset/Rastrelliger Faughni - Not Fresh/IMG_20191019_061245.jpg,True,False
+3410,3450,5,Dataset/Rastrelliger Faughni - Not Fresh/IMG_20191018_055759.jpg,Dataset/Rastrelliger Faughni - Not Fresh/IMG_20191019_061352.jpg,True,False
+3469,3556,6,Dataset/Rastrelliger Faughni - Not Fresh/IMG_20191114_061237.jpg,Dataset/Rastrelliger Faughni - Not Fresh/IMG_20191115_060833.jpg,True,False
+3489,3558,2,Dataset/Rastrelliger Faughni - Not Fresh/IMG_20191114_061712.jpg,Dataset/Rastrelliger Faughni - Not Fresh/IMG_20191115_060917.jpg,True,False
+3524,3529,3,Dataset/Rastrelliger Faughni - Not Fresh/IMG_20191114_062048_3.jpg,Dataset/Rastrelliger Faughni - Not Fresh/IMG_20191114_062112_2.jpg,True,False
+3598,3784,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062520.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_061429.jpg,True,False
+3598,3880,1,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062520.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062200.jpg,False,False
+3598,3886,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062520.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062344.jpg,False,False
+3598,4170,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062520.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054111.jpg,False,False
+3598,4204,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062520.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055014.jpg,False,False
+3600,3632,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062556.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063625.jpg,True,False
+3600,3869,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062556.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065416.jpg,False,False
+3600,3882,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062556.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062228.jpg,False,False
+3600,3906,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062556.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063042.jpg,False,False
+3600,4162,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062556.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_053955.jpg,False,False
+3600,4194,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062556.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054821.jpg,False,False
+3600,4230,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062556.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055931.jpg,False,False
+3602,3884,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062633.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062312.jpg,False,False
+3606,3638,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062813.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_061848.jpg,True,False
+3606,3646,2,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062813.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062137.jpg,True,False
+3606,3784,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062813.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_061429.jpg,True,False
+3606,3894,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062813.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062620.jpg,False,False
+3606,4204,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062813.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055014.jpg,False,False
+3608,3624,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062848.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063410.jpg,True,False
+3608,3628,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062848.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063512.jpg,True,False
+3608,3632,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062848.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063625.jpg,True,False
+3608,3652,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062848.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062311.jpg,True,False
+3608,3656,2,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062848.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062503.jpg,True,False
+3608,3668,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062848.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062855.jpg,True,False
+3608,3672,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062848.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063007.jpg,True,False
+3608,3861,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062848.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_064931.jpg,False,False
+3608,3869,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062848.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065416.jpg,False,False
+3608,3874,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062848.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065616.jpg,False,False
+3608,3890,1,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062848.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062529.jpg,False,False
+3608,3898,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062848.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062755.jpg,False,False
+3608,3906,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062848.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063042.jpg,False,False
+3608,3914,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062848.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063305.jpg,False,False
+3608,4162,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062848.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_053955.jpg,False,False
+3608,4182,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062848.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054533.jpg,False,False
+3608,4190,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062848.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054734.jpg,False,False
+3608,4222,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062848.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055647.jpg,False,False
+3608,4230,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062848.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055931.jpg,False,False
+3608,4234,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062848.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060034.jpg,False,False
+3610,4176,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062915.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054327.jpg,False,False
+3612,3633,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062955.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063634.jpg,True,False
+3612,4207,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062955.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055059.jpg,False,False
+3612,4214,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_062955.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055326.jpg,False,False
+3614,3662,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063049.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062725.jpg,True,False
+3614,3900,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063049.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062831.jpg,False,False
+3615,4181,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063058.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054522.jpg,False,False
+3615,4213,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063058.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055311.jpg,False,False
+3615,4295,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063058.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063822.jpg,False,False
+3619,4221,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063245.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055627.jpg,False,False
+3620,3638,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063306.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_061848.jpg,True,False
+3620,3660,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063306.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062619.jpg,True,False
+3620,3676,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063306.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063140.jpg,True,False
+3620,3837,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063306.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_062249_3.jpg,True,False
+3620,3894,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063306.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062620.jpg,False,False
+3620,4222,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063306.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055647.jpg,False,False
+3620,4226,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063306.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055754.jpg,False,False
+3620,4242,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063306.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060312.jpg,False,False
+3622,3662,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063347.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062725.jpg,True,False
+3624,3628,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063410.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063512.jpg,True,False
+3624,3656,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063410.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062503.jpg,True,False
+3624,3664,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063410.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062750.jpg,True,False
+3624,3668,2,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063410.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062855.jpg,True,False
+3624,3672,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063410.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063007.jpg,True,False
+3624,3861,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063410.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_064931.jpg,False,False
+3624,3868,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063410.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065157.jpg,False,False
+3624,3869,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063410.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065416.jpg,False,False
+3624,3882,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063410.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062228.jpg,False,False
+3624,3890,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063410.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062529.jpg,False,False
+3624,3898,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063410.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062755.jpg,False,False
+3624,3906,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063410.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063042.jpg,False,False
+3624,3914,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063410.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063305.jpg,False,False
+3624,4182,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063410.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054533.jpg,False,False
+3624,4190,2,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063410.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054734.jpg,False,False
+3624,4194,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063410.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054821.jpg,False,False
+3624,4198,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063410.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054919.jpg,False,False
+3624,4222,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063410.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055647.jpg,False,False
+3624,4230,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063410.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055931.jpg,False,False
+3626,4367,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063446.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191115_063806.jpg,False,False
+3627,3673,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063458.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063031.jpg,True,False
+3628,3656,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063512.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062503.jpg,True,False
+3628,3664,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063512.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062750.jpg,True,False
+3628,3668,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063512.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062855.jpg,True,False
+3628,3672,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063512.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063007.jpg,True,False
+3628,3861,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063512.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_064931.jpg,False,False
+3628,3869,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063512.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065416.jpg,False,False
+3628,3890,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063512.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062529.jpg,False,False
+3628,3898,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063512.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062755.jpg,False,False
+3628,3906,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063512.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063042.jpg,False,False
+3628,3914,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063512.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063305.jpg,False,False
+3628,4163,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063512.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054007.jpg,False,False
+3628,4190,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063512.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054734.jpg,False,False
+3628,4194,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063512.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054821.jpg,False,False
+3630,4196,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063557.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054901.jpg,False,False
+3630,4236,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063557.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060117.jpg,False,False
+3632,3652,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063625.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062311.jpg,True,False
+3632,3656,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063625.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062503.jpg,True,False
+3632,3861,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063625.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_064931.jpg,False,False
+3632,3869,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063625.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065416.jpg,False,False
+3632,3882,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063625.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062228.jpg,False,False
+3632,3906,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063625.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063042.jpg,False,False
+3632,3914,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063625.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063305.jpg,False,False
+3632,4162,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063625.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_053955.jpg,False,False
+3632,4230,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063625.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055931.jpg,False,False
+3633,4163,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063634.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054007.jpg,False,False
+3633,4207,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063634.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055059.jpg,False,False
+3633,4239,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063634.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060212.jpg,False,False
+3634,3651,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063712.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062252.jpg,True,False
+3636,3652,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063753.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062311.jpg,True,False
+3636,3660,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063753.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062619.jpg,True,False
+3636,3676,2,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063753.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063140.jpg,True,False
+3636,3703,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063753.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055919_3.jpg,True,False
+3636,4162,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063753.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_053955.jpg,False,False
+3636,4198,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063753.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054919.jpg,False,False
+3636,4222,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063753.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055647.jpg,False,False
+3636,4242,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191016_063753.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060312.jpg,False,False
+3638,3646,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_061848.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062137.jpg,True,False
+3638,3660,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_061848.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062619.jpg,True,False
+3638,3676,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_061848.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063140.jpg,True,False
+3638,3780,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_061848.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_061336.jpg,True,False
+3638,3784,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_061848.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_061429.jpg,True,False
+3638,3837,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_061848.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_062249_3.jpg,True,False
+3638,3894,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_061848.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062620.jpg,False,False
+3638,4170,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_061848.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054111.jpg,False,False
+3638,4204,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_061848.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055014.jpg,False,False
+3638,4220,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_061848.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055549.jpg,False,False
+3638,4242,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_061848.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060312.jpg,False,False
+3639,3812,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_061856.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_062006.jpg,True,False
+3639,3918,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_061856.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063424.jpg,False,False
+3639,4095,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_061856.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060916_2.jpg,False,False
+3639,4203,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_061856.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_055015.jpg,False,False
+3639,4205,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_061856.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055028.jpg,False,False
+3639,4229,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_061856.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055910.jpg,False,False
+3644,3974,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062033.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073542.jpg,False,False
+3646,3784,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062137.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_061429.jpg,True,False
+3646,4204,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062137.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055014.jpg,False,False
+3646,4228,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062137.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055859.jpg,False,False
+3647,3670,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062150.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062945.jpg,True,False
+3647,3730,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062150.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060331.jpg,True,False
+3647,3897,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062150.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062736.jpg,False,False
+3647,3918,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062150.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063424.jpg,False,False
+3647,4088,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062150.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060853_1.jpg,False,False
+3647,4203,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062150.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_055015.jpg,False,False
+3647,4205,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062150.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055028.jpg,False,False
+3649,3681,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062216.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055547.jpg,True,False
+3651,3659,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062252.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062555.jpg,True,False
+3651,3680,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062252.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055541.jpg,True,False
+3651,3750,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062252.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060519_1.jpg,True,False
+3651,3897,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062252.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062736.jpg,False,False
+3651,3947,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062252.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_061419_2.jpg,False,False
+3651,3976,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062252.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073643.jpg,False,False
+3651,4017,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062252.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073933_7.jpg,False,False
+3651,4018,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062252.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074040.jpg,False,False
+3651,4045,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062252.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074320_4.jpg,False,False
+3651,4103,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062252.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060949_1.jpg,False,False
+3651,4126,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062252.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061234_1.jpg,False,False
+3651,4129,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062252.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061234_4.jpg,False,False
+3651,4133,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062252.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061244_4.jpg,False,False
+3651,4254,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062252.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063335.jpg,False,False
+3651,4377,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062252.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191115_063920.jpg,False,False
+3652,3656,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062311.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062503.jpg,True,False
+3652,3676,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062311.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063140.jpg,True,False
+3652,3861,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062311.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_064931.jpg,False,False
+3652,3869,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062311.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065416.jpg,False,False
+3652,3882,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062311.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062228.jpg,False,False
+3652,3898,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062311.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062755.jpg,False,False
+3652,3906,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062311.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063042.jpg,False,False
+3652,3914,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062311.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063305.jpg,False,False
+3652,4162,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062311.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_053955.jpg,False,False
+3652,4182,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062311.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054533.jpg,False,False
+3652,4190,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062311.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054734.jpg,False,False
+3652,4222,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062311.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055647.jpg,False,False
+3652,4234,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062311.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060034.jpg,False,False
+3653,4203,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062326.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_055015.jpg,False,False
+3654,3723,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062427.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060241.jpg,True,False
+3654,3896,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062427.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062725.jpg,False,False
+3654,3966,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062427.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073423.jpg,False,False
+3654,4021,2,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062427.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074056.jpg,False,False
+3654,4172,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062427.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054231.jpg,False,False
+3654,4187,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062427.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054642.jpg,False,False
+3654,4257,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062427.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063401.jpg,False,False
+3654,4295,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062427.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063822.jpg,False,False
+3654,4352,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062427.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191115_063614.jpg,False,False
+3655,3786,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062442.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_061529.jpg,True,False
+3655,4173,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062442.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054240.jpg,False,False
+3656,3668,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062503.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062855.jpg,True,False
+3656,3672,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062503.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063007.jpg,True,False
+3656,3861,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062503.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_064931.jpg,False,False
+3656,3869,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062503.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065416.jpg,False,False
+3656,3890,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062503.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062529.jpg,False,False
+3656,3898,2,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062503.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062755.jpg,False,False
+3656,3906,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062503.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063042.jpg,False,False
+3656,3914,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062503.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063305.jpg,False,False
+3656,4162,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062503.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_053955.jpg,False,False
+3656,4182,1,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062503.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054533.jpg,False,False
+3656,4190,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062503.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054734.jpg,False,False
+3656,4222,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062503.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055647.jpg,False,False
+3656,4230,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062503.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055931.jpg,False,False
+3656,4234,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062503.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060034.jpg,False,False
+3659,4129,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062555.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061234_4.jpg,False,False
+3659,4254,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062555.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063335.jpg,False,False
+3660,3676,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062619.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063140.jpg,True,False
+3660,3703,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062619.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055919_3.jpg,True,False
+3660,3837,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062619.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_062249_3.jpg,True,False
+3660,3894,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062619.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062620.jpg,False,False
+3660,3920,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062619.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_061116_1.jpg,False,False
+3660,4170,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062619.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054111.jpg,False,False
+3660,4242,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062619.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060312.jpg,False,False
+3662,4160,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062725.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_053930.jpg,False,False
+3662,4196,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062725.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054901.jpg,False,False
+3662,4236,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062725.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060117.jpg,False,False
+3664,3668,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062750.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062855.jpg,True,False
+3664,3672,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062750.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063007.jpg,True,False
+3664,3869,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062750.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065416.jpg,False,False
+3664,3898,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062750.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062755.jpg,False,False
+3664,3906,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062750.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063042.jpg,False,False
+3664,3914,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062750.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063305.jpg,False,False
+3664,4163,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062750.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054007.jpg,False,False
+3664,4190,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062750.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054734.jpg,False,False
+3664,4194,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062750.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054821.jpg,False,False
+3664,4234,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062750.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060034.jpg,False,False
+3668,3672,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062855.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063007.jpg,True,False
+3668,3861,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062855.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_064931.jpg,False,False
+3668,3869,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062855.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065416.jpg,False,False
+3668,3882,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062855.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062228.jpg,False,False
+3668,3890,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062855.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062529.jpg,False,False
+3668,3898,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062855.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062755.jpg,False,False
+3668,3906,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062855.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063042.jpg,False,False
+3668,3914,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062855.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063305.jpg,False,False
+3668,4182,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062855.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054533.jpg,False,False
+3668,4190,2,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062855.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054734.jpg,False,False
+3668,4194,2,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062855.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054821.jpg,False,False
+3668,4198,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062855.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054919.jpg,False,False
+3668,4222,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062855.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055647.jpg,False,False
+3668,4230,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062855.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055931.jpg,False,False
+3668,4234,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062855.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060034.jpg,False,False
+3669,4199,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062909.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054930.jpg,False,False
+3669,4231,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062909.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055949.jpg,False,False
+3670,3897,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062945.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062736.jpg,False,False
+3671,4237,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_062954.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060127.jpg,False,False
+3672,3861,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063007.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_064931.jpg,False,False
+3672,3869,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063007.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065416.jpg,False,False
+3672,3890,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063007.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062529.jpg,False,False
+3672,3898,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063007.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062755.jpg,False,False
+3672,3906,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063007.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063042.jpg,False,False
+3672,3914,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063007.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063305.jpg,False,False
+3672,4182,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063007.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054533.jpg,False,False
+3672,4190,2,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063007.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054734.jpg,False,False
+3672,4194,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063007.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054821.jpg,False,False
+3672,4198,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063007.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054919.jpg,False,False
+3672,4210,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063007.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055149.jpg,False,False
+3672,4222,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063007.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055647.jpg,False,False
+3672,4238,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063007.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060201.jpg,False,False
+3674,4075,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063048.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060650.jpg,False,False
+3676,3681,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063140.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055547.jpg,True,False
+3676,3703,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063140.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055919_3.jpg,True,False
+3676,3837,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063140.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_062249_3.jpg,True,False
+3676,4170,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063140.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054111.jpg,False,False
+3676,4210,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063140.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055149.jpg,False,False
+3676,4218,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063140.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055432.jpg,False,False
+3676,4222,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063140.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055647.jpg,False,False
+3676,4242,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191017_063140.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060312.jpg,False,False
+3678,3744,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055510.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060506_1.jpg,True,False
+3678,4098,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055510.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060920_3.jpg,False,False
+3679,3880,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055518.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062200.jpg,False,False
+3679,3886,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055518.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062344.jpg,False,False
+3679,4170,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055518.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054111.jpg,False,False
+3679,4242,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055518.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060312.jpg,False,False
+3680,3897,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055541.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062736.jpg,False,False
+3680,4018,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055541.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074040.jpg,False,False
+3680,4045,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055541.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074320_4.jpg,False,False
+3680,4126,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055541.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061234_1.jpg,False,False
+3680,4254,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055541.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063335.jpg,False,False
+3681,3696,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055547.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055841_1.jpg,True,False
+3681,4222,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055547.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055647.jpg,False,False
+3696,4226,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055841_1.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055754.jpg,False,False
+3697,3989,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055841_2.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073749.jpg,False,False
+3697,4081,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055841_2.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060733.jpg,False,False
+3697,4084,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055841_2.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060846_1.jpg,False,False
+3697,4092,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055841_2.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060913_1.jpg,False,False
+3697,4095,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055841_2.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060916_2.jpg,False,False
+3697,4101,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055841_2.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060928_2.jpg,False,False
+3697,4199,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055841_2.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054930.jpg,False,False
+3697,4203,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055841_2.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_055015.jpg,False,False
+3697,4205,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055841_2.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055028.jpg,False,False
+3701,4017,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055919_1.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073933_7.jpg,False,False
+3703,4202,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055919_3.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_055000.jpg,False,False
+3703,4242,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055919_3.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060312.jpg,False,False
+3707,4084,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055940_3.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060846_1.jpg,False,False
+3708,3711,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_055940_4.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060010_3.jpg,True,False
+3716,3719,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060029_3.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060040_3.jpg,True,False
+3720,3722,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060228.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060237.jpg,True,False
+3721,4093,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060233.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060913_2.jpg,False,False
+3722,3725,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060237.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060249.jpg,True,False
+3722,3817,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060237.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_062044.jpg,True,False
+3722,3818,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060237.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_062048.jpg,True,False
+3722,3824,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060237.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_062211_2.jpg,True,False
+3722,3831,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060237.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_062241_2.jpg,True,False
+3722,4353,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060237.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191115_063618.jpg,False,False
+3723,4352,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060241.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191115_063614.jpg,False,False
+3724,3750,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060246.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060519_1.jpg,True,False
+3725,3817,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060249.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_062044.jpg,True,False
+3725,4353,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060249.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191115_063618.jpg,False,False
+3725,4356,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060249.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191115_063629.jpg,False,False
+3728,3988,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060321.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073746.jpg,False,False
+3729,4095,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060326.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060916_2.jpg,False,False
+3730,3897,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060331.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062736.jpg,False,False
+3730,4034,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060331.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074230_1.jpg,False,False
+3730,4077,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060331.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060718.jpg,False,False
+3730,4092,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060331.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060913_1.jpg,False,False
+3730,4097,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060331.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060920_2.jpg,False,False
+3734,4034,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060345.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074230_1.jpg,False,False
+3734,4083,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060345.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060739.jpg,False,False
+3734,4097,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060345.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060920_2.jpg,False,False
+3734,4140,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060345.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061303_2.jpg,False,False
+3734,4217,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060345.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055415.jpg,False,False
+3735,4089,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060348.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060853_2.jpg,False,False
+3744,3930,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060506_1.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_061134_3.jpg,False,False
+3745,4094,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060506_2.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060916_1.jpg,False,False
+3750,3834,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060519_1.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_062245_3.jpg,True,False
+3750,4018,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060519_1.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074040.jpg,False,False
+3750,4045,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060519_1.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074320_4.jpg,False,False
+3750,4098,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060519_1.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060920_3.jpg,False,False
+3750,4102,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060519_1.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060928_3.jpg,False,False
+3750,4254,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060519_1.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063335.jpg,False,False
+3750,4377,4,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060519_1.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191115_063920.jpg,False,False
+3763,3768,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060714_4.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191112_060732_4.jpg,True,False
+3780,3784,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_061336.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_061429.jpg,True,False
+3780,3837,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_061336.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_062249_3.jpg,True,False
+3780,3880,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_061336.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062200.jpg,False,False
+3780,3886,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_061336.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062344.jpg,False,False
+3780,4204,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_061336.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055014.jpg,False,False
+3782,4170,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_061408.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054111.jpg,False,False
+3784,3880,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_061429.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062200.jpg,False,False
+3784,4145,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_061429.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061303_7.jpg,False,False
+3784,4204,2,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_061429.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055014.jpg,False,False
+3801,3803,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_061824_2.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_061836_2.jpg,True,False
+3812,4078,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_062006.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060722.jpg,False,False
+3812,4212,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_062006.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055248.jpg,False,False
+3821,3892,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_062128.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062554.jpg,False,False
+3824,3831,2,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_062211_2.jpg,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_062241_2.jpg,True,False
+3834,4045,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_062245_3.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074320_4.jpg,False,False
+3837,3894,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_062249_3.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062620.jpg,False,False
+3837,3920,3,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_062249_3.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_061116_1.jpg,False,False
+3837,4242,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_062249_3.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060312.jpg,False,False
+3843,4369,5,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_062505_1.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191115_063812.jpg,False,False
+3848,3897,6,Dataset/Upeneus Moluccensis - Fresh/IMG_20191113_062505_6.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062736.jpg,False,False
+3859,3867,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_064903.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065137.jpg,True,False
+3859,3889,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_064903.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062512.jpg,True,False
+3861,3868,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_064931.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065157.jpg,True,False
+3861,3869,3,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_064931.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065416.jpg,True,False
+3861,3874,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_064931.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065616.jpg,True,False
+3861,3882,4,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_064931.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062228.jpg,True,False
+3861,3890,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_064931.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062529.jpg,True,False
+3861,3898,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_064931.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062755.jpg,True,False
+3861,3906,3,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_064931.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063042.jpg,True,False
+3861,3914,3,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_064931.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063305.jpg,True,False
+3861,4162,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_064931.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_053955.jpg,False,False
+3861,4182,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_064931.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054533.jpg,False,False
+3861,4190,4,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_064931.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054734.jpg,False,False
+3861,4194,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_064931.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054821.jpg,False,False
+3861,4198,4,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_064931.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054919.jpg,False,False
+3861,4222,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_064931.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055647.jpg,False,False
+3861,4230,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_064931.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055931.jpg,False,False
+3862,3892,4,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_064950.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062554.jpg,True,False
+3862,4019,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_064950.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074045.jpg,True,False
+3863,3879,4,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065006.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065707.jpg,True,False
+3863,3893,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065006.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062603.jpg,True,False
+3868,4162,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065157.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_053955.jpg,False,False
+3869,3874,4,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065416.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065616.jpg,True,False
+3869,3882,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065416.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062228.jpg,True,False
+3869,3890,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065416.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062529.jpg,True,False
+3869,3898,4,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065416.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062755.jpg,True,False
+3869,3906,0,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065416.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063042.jpg,True,False
+3869,3914,2,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065416.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063305.jpg,True,False
+3869,4163,4,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065416.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054007.jpg,False,False
+3869,4182,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065416.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054533.jpg,False,False
+3869,4190,3,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065416.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054734.jpg,False,False
+3869,4194,3,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065416.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054821.jpg,False,False
+3869,4198,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065416.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054919.jpg,False,False
+3869,4222,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065416.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055647.jpg,False,False
+3869,4230,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065416.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055931.jpg,False,False
+3869,4234,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065416.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060034.jpg,False,False
+3874,3906,4,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065616.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063042.jpg,True,False
+3874,3914,4,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191014_065616.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063305.jpg,True,False
+3880,3886,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062200.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062344.jpg,True,False
+3880,4170,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062200.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054111.jpg,False,False
+3880,4204,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062200.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055014.jpg,False,False
+3882,3906,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062228.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063042.jpg,True,False
+3882,3914,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062228.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063305.jpg,True,False
+3882,4162,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062228.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_053955.jpg,False,False
+3882,4182,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062228.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054533.jpg,False,False
+3882,4190,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062228.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054734.jpg,False,False
+3882,4198,4,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062228.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054919.jpg,False,False
+3882,4222,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062228.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055647.jpg,False,False
+3882,4238,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062228.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060201.jpg,False,False
+3885,4221,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062322.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055627.jpg,False,False
+3886,4170,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062344.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054111.jpg,False,False
+3886,4242,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062344.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060312.jpg,False,False
+3888,4196,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062505.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054901.jpg,False,False
+3890,3898,3,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062529.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062755.jpg,True,False
+3890,3906,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062529.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063042.jpg,True,False
+3890,4162,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062529.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_053955.jpg,False,False
+3890,4174,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062529.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054259.jpg,False,False
+3890,4182,4,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062529.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054533.jpg,False,False
+3890,4190,2,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062529.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054734.jpg,False,False
+3890,4194,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062529.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054821.jpg,False,False
+3890,4222,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062529.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055647.jpg,False,False
+3890,4230,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062529.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055931.jpg,False,False
+3892,3981,3,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062554.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073703.jpg,True,False
+3892,4016,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062554.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073933_6.jpg,True,False
+3892,4019,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062554.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074045.jpg,True,False
+3892,4020,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062554.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074049.jpg,True,False
+3892,4127,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062554.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061234_2.jpg,True,False
+3892,4131,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062554.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061244_2.jpg,True,False
+3892,4295,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062554.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063822.jpg,False,False
+3893,3909,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062603.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063123.jpg,True,False
+3894,4182,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062620.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054533.jpg,False,False
+3894,4222,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062620.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055647.jpg,False,False
+3896,3904,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062725.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063009.jpg,True,False
+3896,4021,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062725.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074056.jpg,True,False
+3896,4295,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062725.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063822.jpg,False,False
+3897,3978,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062736.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073651.jpg,True,False
+3897,4045,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062736.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074320_4.jpg,True,False
+3897,4091,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062736.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060856_2.jpg,True,False
+3897,4126,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062736.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061234_1.jpg,True,False
+3898,3906,4,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062755.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063042.jpg,True,False
+3898,3914,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062755.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063305.jpg,True,False
+3898,4182,3,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062755.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054533.jpg,False,False
+3898,4190,1,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062755.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054734.jpg,False,False
+3898,4194,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062755.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054821.jpg,False,False
+3898,4210,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062755.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055149.jpg,False,False
+3898,4222,3,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062755.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055647.jpg,False,False
+3898,4234,4,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062755.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060034.jpg,False,False
+3900,4229,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062831.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055910.jpg,False,False
+3901,3917,3,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_062841.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063357.jpg,True,False
+3906,3914,2,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063042.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063305.jpg,True,False
+3906,4163,4,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063042.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054007.jpg,False,False
+3906,4182,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063042.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054533.jpg,False,False
+3906,4190,3,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063042.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054734.jpg,False,False
+3906,4194,3,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063042.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054821.jpg,False,False
+3906,4198,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063042.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054919.jpg,False,False
+3906,4222,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063042.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055647.jpg,False,False
+3906,4230,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063042.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055931.jpg,False,False
+3906,4234,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063042.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060034.jpg,False,False
+3908,4353,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063111.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191115_063618.jpg,False,False
+3910,4214,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063144.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055326.jpg,False,False
+3914,4163,4,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063305.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054007.jpg,False,False
+3914,4190,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063305.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054734.jpg,False,False
+3914,4194,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063305.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054821.jpg,False,False
+3914,4198,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063305.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054919.jpg,False,False
+3917,4031,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063357.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074218_2.jpg,True,False
+3918,4095,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063424.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060916_2.jpg,True,False
+3918,4203,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063424.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_055015.jpg,False,False
+3918,4205,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191015_063424.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055028.jpg,False,False
+3920,4210,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_061116_1.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055149.jpg,False,False
+3920,4242,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_061116_1.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060312.jpg,False,False
+3933,4195,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_061237_1.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054829.jpg,False,False
+3933,4231,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_061237_1.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055949.jpg,False,False
+3963,4163,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073349.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054007.jpg,False,False
+3966,4021,3,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073423.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074056.jpg,True,False
+3966,4187,3,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073423.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054642.jpg,False,False
+3966,4295,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073423.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063822.jpg,False,False
+3970,3973,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073501.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073529.jpg,True,False
+3975,4315,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073551.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191115_062807.jpg,False,False
+3976,4018,4,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073643.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074040.jpg,True,False
+3976,4050,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073643.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074333_3.jpg,True,False
+3976,4351,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073643.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191115_063611.jpg,False,False
+3979,4021,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073655.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074056.jpg,True,False
+3981,4016,4,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073703.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073933_6.jpg,True,False
+3981,4021,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073703.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074056.jpg,True,False
+3981,4127,3,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073703.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061234_2.jpg,True,False
+3981,4131,3,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073703.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061244_2.jpg,True,False
+3981,4143,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073703.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061303_5.jpg,True,False
+3984,4120,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073732.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061038_6.jpg,True,False
+3985,4027,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073735.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074146.jpg,True,False
+4008,4254,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073904_4.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063335.jpg,False,False
+4009,4075,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073904_5.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060650.jpg,True,False
+4009,4081,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073904_5.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060733.jpg,True,False
+4016,4143,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073933_6.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061303_5.jpg,True,False
+4017,4018,4,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073933_7.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074040.jpg,True,False
+4017,4045,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073933_7.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074320_4.jpg,True,False
+4017,4129,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073933_7.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061234_4.jpg,True,False
+4017,4295,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_073933_7.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063822.jpg,False,False
+4018,4022,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074040.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074100.jpg,True,False
+4018,4045,4,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074040.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074320_4.jpg,True,False
+4018,4103,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074040.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060949_1.jpg,True,False
+4018,4129,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074040.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061234_4.jpg,True,False
+4018,4254,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074040.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063335.jpg,False,False
+4018,4278,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074040.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063617_2.jpg,False,False
+4018,4295,4,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074040.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063822.jpg,False,False
+4018,4377,3,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074040.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191115_063920.jpg,False,False
+4019,4020,4,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074045.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074049.jpg,True,False
+4019,4045,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074045.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074320_4.jpg,True,False
+4019,4098,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074045.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060920_3.jpg,True,False
+4021,4115,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074056.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061038_1.jpg,True,False
+4021,4172,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074056.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054231.jpg,False,False
+4021,4187,4,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074056.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054642.jpg,False,False
+4021,4254,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074056.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063335.jpg,False,False
+4021,4295,3,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074056.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063822.jpg,False,False
+4021,4351,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074056.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191115_063611.jpg,False,False
+4021,4352,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074056.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191115_063614.jpg,False,False
+4022,4295,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074100.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063822.jpg,False,False
+4025,4209,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074133.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055126.jpg,False,False
+4028,4158,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074149.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061359_6.jpg,True,False
+4034,4097,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074230_1.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060920_2.jpg,True,False
+4034,4140,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074230_1.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061303_2.jpg,True,False
+4034,4217,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074230_1.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055415.jpg,False,False
+4035,4045,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074230_2.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074320_4.jpg,True,False
+4035,4126,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074230_2.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061234_1.jpg,True,False
+4045,4081,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074320_4.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060733.jpg,True,False
+4045,4098,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074320_4.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060920_3.jpg,True,False
+4045,4126,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074320_4.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061234_1.jpg,True,False
+4050,4295,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191110_074333_3.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063822.jpg,False,False
+4061,4202,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060334.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_055000.jpg,False,False
+4061,4242,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060334.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060312.jpg,False,False
+4077,4203,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060718.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_055015.jpg,False,False
+4080,4217,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060730.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055415.jpg,False,False
+4081,4084,1,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060733.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060846_1.jpg,True,False
+4081,4092,4,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060733.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060913_1.jpg,True,False
+4084,4092,3,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060846_1.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060913_1.jpg,True,False
+4093,4107,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060913_2.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060949_5.jpg,True,False
+4093,4309,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060913_2.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_064007_3.jpg,False,False
+4095,4101,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060916_2.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060928_2.jpg,True,False
+4095,4205,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060916_2.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055028.jpg,False,False
+4097,4140,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060920_2.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061303_2.jpg,True,False
+4097,4217,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060920_2.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055415.jpg,False,False
+4098,4271,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060920_3.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063550.jpg,False,False
+4101,4205,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060928_2.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055028.jpg,False,False
+4103,4254,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060949_1.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063335.jpg,False,False
+4103,4295,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_060949_1.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063822.jpg,False,False
+4115,4172,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061038_1.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054231.jpg,False,False
+4115,4293,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061038_1.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063813.jpg,False,False
+4115,4295,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061038_1.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063822.jpg,False,False
+4127,4131,2,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061234_2.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061244_2.jpg,True,False
+4129,4133,3,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061234_4.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061244_4.jpg,True,False
+4129,4357,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061234_4.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191115_063634.jpg,False,False
+4130,4134,3,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061244_1.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061255_1.jpg,True,False
+4130,4141,5,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061244_1.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061303_3.jpg,True,False
+4133,4240,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061244_4.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060236.jpg,False,False
+4134,4141,4,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061255_1.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061303_3.jpg,True,False
+4143,4150,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061303_5.jpg,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061316_5.jpg,True,False
+4145,4204,6,Dataset/Upeneus Moluccensis - Highly Fresh/IMG_20191111_061303_7.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055014.jpg,False,False
+4160,4196,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_053930.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054901.jpg,True,False
+4160,4236,5,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_053930.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060117.jpg,True,False
+4162,4174,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_053955.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054259.jpg,True,False
+4162,4182,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_053955.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054533.jpg,True,False
+4162,4190,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_053955.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054734.jpg,True,False
+4162,4230,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_053955.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055931.jpg,True,False
+4163,4191,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054007.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054744.jpg,True,False
+4170,4242,5,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054111.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060312.jpg,True,False
+4172,4295,5,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054231.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063822.jpg,True,False
+4173,4176,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054240.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054327.jpg,True,False
+4173,4297,5,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054240.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063938_2.jpg,True,False
+4174,4218,5,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054259.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055432.jpg,True,False
+4180,4229,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054510.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055910.jpg,True,False
+4181,4213,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054522.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055311.jpg,True,False
+4181,4295,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054522.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063822.jpg,True,False
+4181,4340,5,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054522.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191115_063249.jpg,True,False
+4182,4190,4,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054533.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054734.jpg,True,False
+4182,4198,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054533.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054919.jpg,True,False
+4182,4222,2,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054533.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055647.jpg,True,False
+4182,4230,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054533.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055931.jpg,True,False
+4182,4234,5,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054533.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060034.jpg,True,False
+4187,4295,5,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054642.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063822.jpg,True,False
+4190,4194,4,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054734.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054821.jpg,True,False
+4190,4198,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054734.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054919.jpg,True,False
+4190,4222,4,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054734.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055647.jpg,True,False
+4190,4230,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054734.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055931.jpg,True,False
+4190,4234,5,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054734.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060034.jpg,True,False
+4191,4239,3,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054744.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060212.jpg,True,False
+4194,4230,4,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054821.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055931.jpg,True,False
+4196,4236,5,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054901.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060117.jpg,True,False
+4198,4222,4,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054919.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055647.jpg,True,False
+4198,4238,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054919.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060201.jpg,True,False
+4199,4203,4,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054930.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_055015.jpg,True,False
+4199,4239,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_054930.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060212.jpg,True,False
+4202,4238,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_055000.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060201.jpg,True,False
+4202,4242,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_055000.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060312.jpg,True,False
+4203,4205,4,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191018_055015.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055028.jpg,True,False
+4204,4228,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055014.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055859.jpg,True,False
+4206,4226,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055049.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055754.jpg,True,False
+4209,4295,5,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055126.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063822.jpg,True,False
+4210,4218,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055149.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055432.jpg,True,False
+4210,4222,5,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055149.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055647.jpg,True,False
+4213,4267,5,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055311.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063535.jpg,True,False
+4213,4295,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055311.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063822.jpg,True,False
+4219,4224,5,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055445.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055724.jpg,True,False
+4222,4226,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055647.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055754.jpg,True,False
+4222,4234,5,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055647.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060034.jpg,True,False
+4222,4238,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055647.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060201.jpg,True,False
+4230,4234,5,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_055931.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191019_060034.jpg,True,False
+4254,4377,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063335.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191115_063920.jpg,True,False
+4257,4351,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063401.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191115_063611.jpg,True,False
+4266,4274,5,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063530.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063611_2.jpg,True,False
+4271,4340,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063550.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191115_063249.jpg,True,False
+4275,4276,2,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063615_1.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063615_2.jpg,True,False
+4295,4371,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063822.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191115_063819.jpg,True,False
+4295,4377,5,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063822.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191115_063920.jpg,True,False
+4301,4307,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063942_3.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_064007_1.jpg,True,False
+4303,4310,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_063947_2.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191114_064011_1.jpg,True,False
+4330,4358,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191115_063132_1.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191115_063656_1.jpg,True,False
+4353,4367,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191115_063618.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191115_063806.jpg,True,False
+4357,4371,6,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191115_063634.jpg,Dataset/Upeneus Moluccensis - Not Fresh/IMG_20191115_063819.jpg,True,False

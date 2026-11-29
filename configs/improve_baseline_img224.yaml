@@ -1,0 +1,12 @@
+name: improve_baseline_img224
+model: baseline
+optimizer: adamw
+lr: 0.0001
+weight_decay: 0.0001
+momentum: 0.9
+batch_size: 64
+epochs: 100
+early_stopping_patience: 15
+augmentation: none
+seed: 42
+img_size: 224

@@ -1,0 +1,8 @@
+{
+  "note": "extra experiment outside the proposal; main comparison and app unchanged",
+  "models": [
+    "baseline",
+    "resnet",
+    "mobilenet"
+  ]
+}

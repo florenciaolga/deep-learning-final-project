@@ -1,0 +1,9 @@
+{
+  "model": "baseline",
+  "rule": "highest val macro F1; within 0.01 -> higher val not-fresh recall -> fewer params",
+  "val_macro_f1": 0.6876087859457196,
+  "val_not_fresh_recall": 0.5279187817258884,
+  "candidates_within_0.01": [
+    "baseline"
+  ]
+}

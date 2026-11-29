@@ -1,0 +1,4 @@
+# Extra experiment (outside the proposal): final settings + geometric augmentation.
+# Everything else is inherited from final_mobilenet.yaml.
+base: final_mobilenet
+augmentation: geo

@@ -1,0 +1,4 @@
+# Group E - max 15 epochs with early stopping (patience 7 on val macro F1)
+base: default
+epochs: 15
+early_stopping_patience: 7

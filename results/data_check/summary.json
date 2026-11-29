@@ -1,0 +1,40 @@
+{
+  "total_files": 4390,
+  "broken_files": 0,
+  "non_rgb_modes": {
+    "RGB": 4390
+  },
+  "num_species": 8,
+  "num_classes_24": 24,
+  "freshness_counts": {
+    "highly_fresh": 1764,
+    "fresh": 1320,
+    "not_fresh": 1306
+  },
+  "min_class_count_24": 80,
+  "max_class_count_24": 336,
+  "width_median": 323.0,
+  "height_median": 319.0,
+  "width_range": [
+    145,
+    3120
+  ],
+  "height_range": [
+    143,
+    4160
+  ],
+  "aspect_ratio_range": [
+    0.37962962962962965,
+    1.7043189368770764
+  ],
+  "exact_duplicate_groups": 0,
+  "exact_duplicate_files": 0,
+  "exact_duplicate_groups_with_conflicting_freshness": 0,
+  "exact_duplicate_groups_across_species": 0,
+  "near_duplicate_pairs": {
+    "hamming<=0": 1,
+    "hamming<=2": 34,
+    "hamming<=4": 213,
+    "hamming<=6": 880
+  }
+}

@@ -1,0 +1,3 @@
+# Group B - batch size 16 (default 32)
+base: default
+batch_size: 16

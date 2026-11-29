@@ -1,0 +1,3 @@
+# Group F - geometric augmentation (crop, flip, rotation)
+base: default
+augmentation: geo

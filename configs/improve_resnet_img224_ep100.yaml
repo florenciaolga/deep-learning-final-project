@@ -1,0 +1,5 @@
+# Improvement experiment, stage 3 follow-up: ResNet at 224 px hit the 50-epoch cap
+# while still improving (best epoch 47 of 50). Same run with a 100-epoch cap;
+# patience stays 7, so early stopping still ends it when validation F1 plateaus.
+base: improve_resnet_img224
+epochs: 100

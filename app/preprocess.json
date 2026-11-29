@@ -1,0 +1,25 @@
+{
+  "img_size": 128,
+  "mean": [
+    0.48323,
+    0.44756,
+    0.42946
+  ],
+  "std": [
+    0.19903,
+    0.19878,
+    0.19827
+  ],
+  "class_names": [
+    "highly_fresh",
+    "fresh",
+    "not_fresh"
+  ],
+  "class_labels": [
+    "Highly fresh",
+    "Fresh",
+    "Not fresh"
+  ],
+  "seed": 42,
+  "stats_from": "training split only"
+}

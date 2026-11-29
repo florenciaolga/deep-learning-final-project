@@ -1,0 +1,59 @@
+{
+  "baseline": {
+    "candidate": "100 ep",
+    "run_dir": "results/improve/improve_baseline_ep100",
+    "val_macro_f1": 0.7099801587301587,
+    "config": {
+      "name": "improve_baseline_ep100",
+      "model": "baseline",
+      "optimizer": "adamw",
+      "lr": 0.0001,
+      "weight_decay": 0.0001,
+      "momentum": 0.9,
+      "batch_size": 64,
+      "epochs": 100,
+      "early_stopping_patience": 15,
+      "augmentation": "none",
+      "seed": 42,
+      "img_size": 128
+    }
+  },
+  "resnet": {
+    "candidate": "224 px, 100 ep",
+    "run_dir": "results/improve/improve_resnet_img224_ep100",
+    "val_macro_f1": 0.7242256191590885,
+    "config": {
+      "name": "improve_resnet_img224_ep100",
+      "model": "resnet",
+      "optimizer": "adamw",
+      "lr": 0.0003,
+      "weight_decay": 0.0001,
+      "momentum": 0.9,
+      "batch_size": 64,
+      "epochs": 100,
+      "early_stopping_patience": 7,
+      "augmentation": "geo",
+      "seed": 42,
+      "img_size": 224
+    }
+  },
+  "mobilenet": {
+    "candidate": "224 px",
+    "run_dir": "results/improve/improve_mobilenet_img224",
+    "val_macro_f1": 0.6918992145272362,
+    "config": {
+      "name": "improve_mobilenet_img224",
+      "model": "mobilenet",
+      "optimizer": "adamw",
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "momentum": 0.9,
+      "batch_size": 64,
+      "epochs": 50,
+      "early_stopping_patience": 7,
+      "augmentation": "geo",
+      "seed": 42,
+      "img_size": 224
+    }
+  }
+}

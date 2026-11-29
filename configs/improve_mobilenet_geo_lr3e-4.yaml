@@ -1,0 +1,5 @@
+# Improvement experiment, stage 2: learning-rate tuning for the augmented model.
+# The reference point (lr 1e-4) is the existing run in results/extra_augmentation/mobilenet.
+# Everything else is inherited from extra_mobilenet_geo.yaml (AdamW, geometric aug, 128 px).
+base: extra_mobilenet_geo
+lr: 0.0003

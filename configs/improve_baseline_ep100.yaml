@@ -1,0 +1,7 @@
+# Improvement experiment, stage 1: the final baseline was still improving at the
+# last epoch (best epoch 49 of 50), so train longer. Patience is raised to 15
+# because lr 1e-4 progresses slowly and validation F1 is noisy from epoch to epoch.
+# Everything else is inherited from final_baseline.yaml (no augmentation, 128 px).
+base: final_baseline
+epochs: 100
+early_stopping_patience: 15

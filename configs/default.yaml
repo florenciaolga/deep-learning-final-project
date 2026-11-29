@@ -1,0 +1,12 @@
+# Default configuration from the proposal: Adam, lr 1e-3, batch 32, 30 epochs, no augmentation.
+model: baseline
+optimizer: adam
+lr: 0.001
+weight_decay: 0.0
+momentum: 0.9
+batch_size: 32
+epochs: 30
+early_stopping_patience: null
+augmentation: none
+seed: 42
+img_size: 128

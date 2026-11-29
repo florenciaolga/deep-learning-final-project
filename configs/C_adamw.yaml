@@ -1,0 +1,4 @@
+# Group C - AdamW with decoupled weight decay 1e-4
+base: default
+optimizer: adamw
+weight_decay: 0.0001

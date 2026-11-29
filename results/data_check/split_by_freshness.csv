@@ -1,0 +1,4 @@
+freshness,train,val,test
+highly_fresh,1248,268,248
+fresh,930,198,192
+not_fresh,916,197,193

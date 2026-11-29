@@ -1,0 +1,44 @@
+{
+  "A": {
+    "variable": "learning rate",
+    "value": "1e-4",
+    "run": "A_lr_1e-4",
+    "val_macro_f1": 0.6623425774110706,
+    "val_not_fresh_recall": 0.5685279187817259
+  },
+  "B": {
+    "variable": "batch size",
+    "value": "64",
+    "run": "B_bs64",
+    "val_macro_f1": 0.6591670049260429,
+    "val_not_fresh_recall": 0.4873096446700508
+  },
+  "C": {
+    "variable": "optimizer",
+    "value": "AdamW (wd 1e-4)",
+    "run": "C_adamw",
+    "val_macro_f1": 0.6708909220324745,
+    "val_not_fresh_recall": 0.5888324873096447
+  },
+  "D": {
+    "variable": "SGD momentum",
+    "value": "0.0",
+    "run": "D_mom0.0",
+    "val_macro_f1": 0.6346456628430994,
+    "val_not_fresh_recall": 0.5736040609137056
+  },
+  "E": {
+    "variable": "max epochs (+early stopping)",
+    "value": "50",
+    "run": "E_ep50",
+    "val_macro_f1": 0.6692522290472263,
+    "val_not_fresh_recall": 0.5228426395939086
+  },
+  "F": {
+    "variable": "augmentation",
+    "value": "none",
+    "run": "default",
+    "val_macro_f1": 0.6425575874747065,
+    "val_not_fresh_recall": 0.5329949238578681
+  }
+}

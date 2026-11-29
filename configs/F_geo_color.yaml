@@ -1,0 +1,3 @@
+# Group F - geometric augmentation + mild colour jitter
+base: default
+augmentation: geo_color

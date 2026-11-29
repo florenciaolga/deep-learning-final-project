@@ -1,0 +1,89 @@
+Training resnet + geometric augmentation ...
+  [extra_resnet_geo] ep 01  train loss 1.006 acc 0.491 | val loss 1.050 acc 0.480 F1 0.466 NF-rec 0.274 | grad 3.44  (22.0s)
+  [extra_resnet_geo] ep 02  train loss 0.917 acc 0.557 | val loss 0.944 acc 0.535 F1 0.498 NF-rec 0.391 | grad 4.01  (15.5s)
+  [extra_resnet_geo] ep 03  train loss 0.871 acc 0.597 | val loss 1.032 acc 0.520 F1 0.500 NF-rec 0.254 | grad 4.24  (16.5s)
+  [extra_resnet_geo] ep 04  train loss 0.851 acc 0.613 | val loss 0.892 acc 0.570 F1 0.537 NF-rec 0.584 | grad 4.32  (24.3s)
+  [extra_resnet_geo] ep 05  train loss 0.823 acc 0.621 | val loss 0.870 acc 0.590 F1 0.548 NF-rec 0.305 | grad 4.32  (23.0s)
+  [extra_resnet_geo] ep 06  train loss 0.800 acc 0.637 | val loss 0.949 acc 0.548 F1 0.548 NF-rec 0.523 | grad 5.07  (12.2s)
+  [extra_resnet_geo] ep 07  train loss 0.793 acc 0.639 | val loss 0.837 acc 0.599 F1 0.561 NF-rec 0.305 | grad 4.79  (12.1s)
+  [extra_resnet_geo] ep 08  train loss 0.766 acc 0.656 | val loss 0.816 acc 0.618 F1 0.595 NF-rec 0.619 | grad 5.27  (12.3s)
+  [extra_resnet_geo] ep 09  train loss 0.755 acc 0.667 | val loss 0.874 acc 0.624 F1 0.582 NF-rec 0.584 | grad 5.24  (12.3s)
+  [extra_resnet_geo] ep 10  train loss 0.735 acc 0.676 | val loss 0.867 acc 0.597 F1 0.556 NF-rec 0.340 | grad 5.63  (11.5s)
+  [extra_resnet_geo] ep 11  train loss 0.725 acc 0.681 | val loss 0.981 acc 0.552 F1 0.553 NF-rec 0.563 | grad 5.56  (11.4s)
+  [extra_resnet_geo] ep 12  train loss 0.705 acc 0.693 | val loss 0.770 acc 0.649 F1 0.623 NF-rec 0.640 | grad 6.10  (12.1s)
+  [extra_resnet_geo] ep 13  train loss 0.704 acc 0.691 | val loss 0.792 acc 0.638 F1 0.614 NF-rec 0.416 | grad 6.15  (10.9s)
+  [extra_resnet_geo] ep 14  train loss 0.669 acc 0.703 | val loss 0.756 acc 0.644 F1 0.623 NF-rec 0.447 | grad 6.23  (11.2s)
+  [extra_resnet_geo] ep 15  train loss 0.675 acc 0.707 | val loss 0.778 acc 0.633 F1 0.627 NF-rec 0.538 | grad 6.32  (11.3s)
+  [extra_resnet_geo] ep 16  train loss 0.644 acc 0.715 | val loss 0.812 acc 0.655 F1 0.622 NF-rec 0.614 | grad 6.42  (13.4s)
+  [extra_resnet_geo] ep 17  train loss 0.650 acc 0.718 | val loss 0.770 acc 0.661 F1 0.640 NF-rec 0.645 | grad 6.55  (12.7s)
+  [extra_resnet_geo] ep 18  train loss 0.614 acc 0.740 | val loss 0.782 acc 0.677 F1 0.653 NF-rec 0.690 | grad 6.65  (12.5s)
+  [extra_resnet_geo] ep 19  train loss 0.614 acc 0.735 | val loss 0.924 acc 0.626 F1 0.585 NF-rec 0.396 | grad 7.16  (11.4s)
+  [extra_resnet_geo] ep 20  train loss 0.602 acc 0.732 | val loss 0.752 acc 0.685 F1 0.669 NF-rec 0.690 | grad 6.99  (12.4s)
+  [extra_resnet_geo] ep 21  train loss 0.585 acc 0.749 | val loss 0.734 acc 0.658 F1 0.642 NF-rec 0.513 | grad 7.38  (11.8s)
+  [extra_resnet_geo] ep 22  train loss 0.568 acc 0.757 | val loss 0.717 acc 0.664 F1 0.648 NF-rec 0.640 | grad 7.33  (12.7s)
+  [extra_resnet_geo] ep 23  train loss 0.542 acc 0.766 | val loss 0.914 acc 0.633 F1 0.616 NF-rec 0.391 | grad 7.35  (12.3s)
+  [extra_resnet_geo] ep 24  train loss 0.564 acc 0.755 | val loss 0.718 acc 0.685 F1 0.664 NF-rec 0.457 | grad 7.63  (12.2s)
+  [extra_resnet_geo] ep 25  train loss 0.540 acc 0.776 | val loss 0.778 acc 0.673 F1 0.655 NF-rec 0.802 | grad 7.13  (11.9s)
+  [extra_resnet_geo] ep 26  train loss 0.519 acc 0.779 | val loss 0.798 acc 0.665 F1 0.644 NF-rec 0.416 | grad 7.49  (12.1s)
+  [extra_resnet_geo] ep 27  train loss 0.506 acc 0.794 | val loss 0.778 acc 0.688 F1 0.667 NF-rec 0.635 | grad 8.01  (12.5s)
+  [extra_resnet_geo] early stopping after 7 epochs without improvement.
+resnet: scoring the test set once ...
+Training mobilenet + geometric augmentation ...
+  [extra_mobilenet_geo] ep 01  train loss 1.074 acc 0.418 | val loss 1.100 acc 0.299 F1 0.153 NF-rec 0.000 | grad 1.21  (12.0s)
+  [extra_mobilenet_geo] ep 02  train loss 1.053 acc 0.437 | val loss 1.053 acc 0.433 F1 0.359 NF-rec 0.056 | grad 1.87  (12.7s)
+  [extra_mobilenet_geo] ep 03  train loss 1.034 acc 0.457 | val loss 1.030 acc 0.452 F1 0.366 NF-rec 0.036 | grad 2.41  (10.2s)
+  [extra_mobilenet_geo] ep 04  train loss 1.001 acc 0.489 | val loss 0.998 acc 0.498 F1 0.445 NF-rec 0.213 | grad 3.06  (10.9s)
+  [extra_mobilenet_geo] ep 05  train loss 0.972 acc 0.516 | val loss 0.970 acc 0.516 F1 0.449 NF-rec 0.137 | grad 4.06  (10.0s)
+  [extra_mobilenet_geo] ep 06  train loss 0.964 acc 0.525 | val loss 0.958 acc 0.523 F1 0.482 NF-rec 0.294 | grad 3.83  (10.6s)
+  [extra_mobilenet_geo] ep 07  train loss 0.938 acc 0.543 | val loss 0.940 acc 0.558 F1 0.523 NF-rec 0.330 | grad 4.22  (9.7s)
+  [extra_mobilenet_geo] ep 08  train loss 0.918 acc 0.557 | val loss 0.923 acc 0.576 F1 0.538 NF-rec 0.340 | grad 4.66  (9.7s)
+  [extra_mobilenet_geo] ep 09  train loss 0.898 acc 0.575 | val loss 0.891 acc 0.570 F1 0.545 NF-rec 0.442 | grad 4.52  (10.5s)
+  [extra_mobilenet_geo] ep 10  train loss 0.891 acc 0.579 | val loss 0.891 acc 0.566 F1 0.534 NF-rec 0.406 | grad 5.13  (9.6s)
+  [extra_mobilenet_geo] ep 11  train loss 0.860 acc 0.590 | val loss 0.892 acc 0.570 F1 0.544 NF-rec 0.482 | grad 5.02  (9.7s)
+  [extra_mobilenet_geo] ep 12  train loss 0.862 acc 0.589 | val loss 0.864 acc 0.594 F1 0.566 NF-rec 0.472 | grad 5.43  (9.7s)
+  [extra_mobilenet_geo] ep 13  train loss 0.851 acc 0.609 | val loss 0.864 acc 0.605 F1 0.579 NF-rec 0.462 | grad 4.98  (11.1s)
+  [extra_mobilenet_geo] ep 14  train loss 0.821 acc 0.620 | val loss 0.857 acc 0.614 F1 0.592 NF-rec 0.462 | grad 5.46  (10.8s)
+  [extra_mobilenet_geo] ep 15  train loss 0.819 acc 0.624 | val loss 0.835 acc 0.603 F1 0.585 NF-rec 0.447 | grad 5.62  (9.8s)
+  [extra_mobilenet_geo] ep 16  train loss 0.811 acc 0.623 | val loss 0.864 acc 0.621 F1 0.599 NF-rec 0.584 | grad 5.68  (11.3s)
+  [extra_mobilenet_geo] ep 17  train loss 0.809 acc 0.631 | val loss 0.850 acc 0.612 F1 0.586 NF-rec 0.518 | grad 5.74  (11.7s)
+  [extra_mobilenet_geo] ep 18  train loss 0.781 acc 0.645 | val loss 0.828 acc 0.605 F1 0.579 NF-rec 0.482 | grad 5.82  (11.0s)
+  [extra_mobilenet_geo] ep 19  train loss 0.778 acc 0.643 | val loss 0.826 acc 0.602 F1 0.575 NF-rec 0.411 | grad 6.63  (10.2s)
+  [extra_mobilenet_geo] ep 20  train loss 0.766 acc 0.648 | val loss 0.843 acc 0.615 F1 0.595 NF-rec 0.492 | grad 6.52  (10.9s)
+  [extra_mobilenet_geo] ep 21  train loss 0.760 acc 0.650 | val loss 0.843 acc 0.621 F1 0.602 NF-rec 0.579 | grad 6.33  (11.9s)
+  [extra_mobilenet_geo] ep 22  train loss 0.757 acc 0.654 | val loss 0.838 acc 0.626 F1 0.601 NF-rec 0.462 | grad 6.85  (10.8s)
+  [extra_mobilenet_geo] ep 23  train loss 0.740 acc 0.669 | val loss 0.823 acc 0.643 F1 0.624 NF-rec 0.472 | grad 6.74  (10.0s)
+  [extra_mobilenet_geo] ep 24  train loss 0.731 acc 0.668 | val loss 0.799 acc 0.646 F1 0.624 NF-rec 0.558 | grad 6.94  (9.8s)
+  [extra_mobilenet_geo] ep 25  train loss 0.726 acc 0.669 | val loss 0.813 acc 0.618 F1 0.601 NF-rec 0.467 | grad 7.00  (9.4s)
+  [extra_mobilenet_geo] ep 26  train loss 0.705 acc 0.682 | val loss 0.841 acc 0.629 F1 0.611 NF-rec 0.457 | grad 7.41  (10.6s)
+  [extra_mobilenet_geo] ep 27  train loss 0.698 acc 0.689 | val loss 0.841 acc 0.609 F1 0.594 NF-rec 0.497 | grad 7.51  (10.2s)
+  [extra_mobilenet_geo] ep 28  train loss 0.695 acc 0.690 | val loss 0.882 acc 0.626 F1 0.603 NF-rec 0.406 | grad 7.30  (10.4s)
+  [extra_mobilenet_geo] ep 29  train loss 0.683 acc 0.700 | val loss 0.835 acc 0.646 F1 0.628 NF-rec 0.472 | grad 7.45  (10.1s)
+  [extra_mobilenet_geo] ep 30  train loss 0.683 acc 0.699 | val loss 0.805 acc 0.649 F1 0.632 NF-rec 0.518 | grad 7.89  (9.8s)
+  [extra_mobilenet_geo] ep 31  train loss 0.660 acc 0.720 | val loss 0.843 acc 0.623 F1 0.607 NF-rec 0.457 | grad 8.06  (10.2s)
+  [extra_mobilenet_geo] ep 32  train loss 0.639 acc 0.715 | val loss 0.840 acc 0.640 F1 0.618 NF-rec 0.452 | grad 7.77  (10.2s)
+  [extra_mobilenet_geo] ep 33  train loss 0.639 acc 0.719 | val loss 0.862 acc 0.624 F1 0.610 NF-rec 0.477 | grad 8.48  (10.5s)
+  [extra_mobilenet_geo] ep 34  train loss 0.626 acc 0.729 | val loss 0.851 acc 0.629 F1 0.609 NF-rec 0.452 | grad 8.66  (10.5s)
+  [extra_mobilenet_geo] ep 35  train loss 0.631 acc 0.729 | val loss 0.835 acc 0.633 F1 0.618 NF-rec 0.503 | grad 8.52  (10.7s)
+  [extra_mobilenet_geo] ep 36  train loss 0.609 acc 0.744 | val loss 0.825 acc 0.638 F1 0.616 NF-rec 0.447 | grad 8.65  (11.0s)
+  [extra_mobilenet_geo] ep 37  train loss 0.595 acc 0.738 | val loss 0.878 acc 0.624 F1 0.605 NF-rec 0.426 | grad 9.10  (9.7s)
+  [extra_mobilenet_geo] early stopping after 7 epochs without improvement.
+mobilenet: scoring the test set once ...
+display_name                   Small ResNet            MobileNetV3-small           
+augmentation             none (main result) geometric none (main result)  geometric
+model                                resnet    resnet          mobilenet  mobilenet
+val_macro_f1                         0.5796    0.6691             0.4933     0.6318
+val_accuracy                         0.6048    0.6848             0.5083     0.6486
+val_not_fresh_recall                 0.6091    0.6904             0.4518     0.5178
+val_loss_at_best                     0.9497    0.7523             1.8408     0.8055
+best_epoch                                4        20                  7         30
+epochs_run                               11        27                 14         37
+train_acc_at_best                    0.7631    0.7317             0.7973     0.6991
+gap_train_minus_val_acc              0.1583     0.047             0.2891     0.0505
+min_val_loss                         0.8981    0.7166             1.0631     0.7989
+train_time_s                       146.1226   366.885           105.5666   388.4048
+test_accuracy                         0.624    0.6967             0.5134     0.6793
+test_macro_f1                        0.6059    0.6803             0.5008     0.6681
+test_not_fresh_recall                0.7098    0.7617             0.4819     0.6632
+test_precision_not_fresh             0.5415    0.6074             0.4537     0.6667
+test_errors_adjacent                    162       139                224        151
+test_errors_extreme                      76        53                 84         52
